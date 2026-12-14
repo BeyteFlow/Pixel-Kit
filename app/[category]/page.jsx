@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
   const cat = CATEGORIES.find((c) => c.slug === category);
   return {
     title: cat ? cat.label : 'Components',
-    description: cat ? `${cat.label} — ${cat.blurb}` : undefined,
+    description: cat ? `${cat.label}: ${cat.blurb}` : undefined,
   };
 }
 

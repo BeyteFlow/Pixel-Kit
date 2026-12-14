@@ -72,13 +72,13 @@ const TWEETS = [
 
 const TWEETS_2 = [
   ['Pixel Kit: A stellar collection of React components to make your landing pages shine ✨', 'G', '@gregberge_', 'av-4'],
-  ['Literally the coolest react library in react —', 'L', '@Logreg_n_coffee', 'av-5'],
+  ['Literally the coolest react library in react.', 'L', '@Logreg_n_coffee', 'av-5'],
   ['Got to know about Pixel Kit and its just wow, the components are incredibly well designed! Really loved the overall feel and quality.', 'I', '@irohandev', 'av-6'],
 ];
 
 const TWEETS_3 = [
   ['Pixel Kit has got to be the most artistic ui component lib I have seen in a while 🤌', 'G', '@GibsonSMurray', 'av-7'],
-  ['Just discovered Pixel Kit — a sleek, minimal, and super dev-friendly React component library. Clean UI, easy to use, and perfect for modern projects.', 'S', '@syskey_dmg', 'av-8'],
+  ['Just discovered Pixel Kit, a sleek, minimal, and super dev-friendly React component library. Clean UI, easy to use, and perfect for modern projects.', 'S', '@syskey_dmg', 'av-8'],
   ['Really impressed by Pixel Kit. Check it out. The Splash Cursor effect is amazing.', 'M', '@makwanadeepam', 'av-9'],
 ];
 

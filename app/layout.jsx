@@ -9,13 +9,13 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 export const metadata = {
   metadataBase: new URL('https://github.com/BeyteFlow/Pixel-Kit'),
   title: {
-    default: 'Pixel Kit — Animated React Components',
-    template: '%s — Pixel Kit',
+    default: 'Pixel Kit: Animated React Components',
+    template: '%s | Pixel Kit',
   },
   description:
     'Pixel Kit is an open source kit of 221 animated React components and backgrounds. Tune every one in the browser, then copy the source into your project.',
   openGraph: {
-    title: 'Pixel Kit — Animated React Components',
+    title: 'Pixel Kit: Animated React Components',
     description:
       '221 animated React components and backgrounds. Tune them live, copy the source, ship them.',
     type: 'website',
