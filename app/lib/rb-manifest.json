@@ -1,0 +1,2856 @@
+[
+ {
+  "slug": "accordion-gallery",
+  "category": "components",
+  "name": "Accordion Gallery",
+  "dir": "AccordionGallery",
+  "entry": "AccordionGallery/AccordionGallery.jsx",
+  "files": [
+   "AccordionGallery.css",
+   "AccordionGallery.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "acid-squares",
+  "category": "backgrounds",
+  "name": "Acid Squares",
+  "dir": "AcidSquares",
+  "entry": "AcidSquares/AcidSquares.jsx",
+  "files": [
+   "AcidSquares.css",
+   "AcidSquares.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "aero-shards",
+  "category": "backgrounds",
+  "name": "Aero Shards",
+  "dir": "AeroShards",
+  "entry": "AeroShards/AeroShards.jsx",
+  "files": [
+   "AeroShards.css",
+   "AeroShards.jsx"
+  ],
+  "deps": [
+   "vgpu@^0.3.1"
+  ]
+ },
+ {
+  "slug": "animated-content",
+  "category": "animations",
+  "name": "Animated Content",
+  "dir": "AnimatedContent",
+  "entry": "AnimatedContent/AnimatedContent.jsx",
+  "files": [
+   "AnimatedContent.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "animated-list",
+  "category": "components",
+  "name": "Animated List",
+  "dir": "AnimatedList",
+  "entry": "AnimatedList/AnimatedList.jsx",
+  "files": [
+   "AnimatedList.css",
+   "AnimatedList.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "antigravity",
+  "category": "backgrounds",
+  "name": "Antigravity",
+  "dir": "Antigravity",
+  "entry": "Antigravity/Antigravity.jsx",
+  "files": [
+   "Antigravity.css",
+   "Antigravity.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "ascii-text",
+  "category": "text-animations",
+  "name": "ASCII Text",
+  "dir": "ASCIIText",
+  "entry": "ASCIIText/ASCIIText.jsx",
+  "files": [
+   "ASCIIText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "aurora",
+  "category": "backgrounds",
+  "name": "Aurora",
+  "dir": "Aurora",
+  "entry": "Aurora/Aurora.jsx",
+  "files": [
+   "Aurora.css",
+   "Aurora.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "balatro",
+  "category": "backgrounds",
+  "name": "Balatro",
+  "dir": "Balatro",
+  "entry": "Balatro/Balatro.jsx",
+  "files": [
+   "Balatro.css",
+   "Balatro.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "ballpit",
+  "category": "backgrounds",
+  "name": "Ballpit",
+  "dir": "Ballpit",
+  "entry": "Ballpit/Ballpit.jsx",
+  "files": [
+   "Ballpit.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "beams",
+  "category": "backgrounds",
+  "name": "Beams",
+  "dir": "Beams",
+  "entry": "Beams/Beams.jsx",
+  "files": [
+   "Beams.css",
+   "Beams.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "bell-toggle",
+  "category": "micro",
+  "name": "Bell Toggle",
+  "dir": "BellToggle",
+  "entry": "BellToggle/BellToggle.jsx",
+  "files": [
+   "BellToggle.css",
+   "BellToggle.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "blob-cursor",
+  "category": "animations",
+  "name": "Blob Cursor",
+  "dir": "BlobCursor",
+  "entry": "BlobCursor/BlobCursor.jsx",
+  "files": [
+   "BlobCursor.css",
+   "BlobCursor.jsx"
+  ],
+  "deps": [
+   "three@^0.180.0"
+  ]
+ },
+ {
+  "slug": "blur-text",
+  "category": "text-animations",
+  "name": "Blur Text",
+  "dir": "BlurText",
+  "entry": "BlurText/BlurText.jsx",
+  "files": [
+   "BlurText.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "border-glow",
+  "category": "components",
+  "name": "Border Glow",
+  "dir": "BorderGlow",
+  "entry": "BorderGlow/BorderGlow.jsx",
+  "files": [
+   "BorderGlow.css",
+   "BorderGlow.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "bounce-cards",
+  "category": "components",
+  "name": "Bounce Cards",
+  "dir": "BounceCards",
+  "entry": "BounceCards/BounceCards.jsx",
+  "files": [
+   "BounceCards.css",
+   "BounceCards.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "branched-menu",
+  "category": "micro",
+  "name": "Branched Menu",
+  "dir": "BranchedMenu",
+  "entry": "BranchedMenu/BranchedMenu.jsx",
+  "files": [
+   "BranchedMenu.css",
+   "BranchedMenu.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "bubble-menu",
+  "category": "components",
+  "name": "Bubble Menu",
+  "dir": "BubbleMenu",
+  "entry": "BubbleMenu/BubbleMenu.jsx",
+  "files": [
+   "BubbleMenu.css",
+   "BubbleMenu.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "call-chip",
+  "category": "micro",
+  "name": "Call Chip",
+  "dir": "CallChip",
+  "entry": "CallChip/CallChip.jsx",
+  "files": [
+   "CallChip.css",
+   "CallChip.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "card-nav",
+  "category": "components",
+  "name": "Card Nav",
+  "dir": "CardNav",
+  "entry": "CardNav/CardNav.jsx",
+  "files": [
+   "CardNav.css",
+   "CardNav.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "card-swap",
+  "category": "components",
+  "name": "Card Swap",
+  "dir": "CardSwap",
+  "entry": "CardSwap/CardSwap.jsx",
+  "files": [
+   "CardSwap.css",
+   "CardSwap.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "carousel",
+  "category": "components",
+  "name": "Carousel",
+  "dir": "Carousel",
+  "entry": "Carousel/Carousel.jsx",
+  "files": [
+   "Carousel.css",
+   "Carousel.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "chroma-grid",
+  "category": "components",
+  "name": "Chroma Grid",
+  "dir": "ChromaGrid",
+  "entry": "ChromaGrid/ChromaGrid.jsx",
+  "files": [
+   "ChromaGrid.css",
+   "ChromaGrid.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "circular-carousel",
+  "category": "components",
+  "name": "Circular Carousel",
+  "dir": "CircularCarousel",
+  "entry": "CircularCarousel/CircularCarousel.jsx",
+  "files": [
+   "CircularCarousel.css",
+   "CircularCarousel.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "circular-gallery",
+  "category": "components",
+  "name": "Circular Gallery",
+  "dir": "CircularGallery",
+  "entry": "CircularGallery/CircularGallery.jsx",
+  "files": [
+   "CircularGallery.css",
+   "CircularGallery.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "circular-text",
+  "category": "text-animations",
+  "name": "Circular Text",
+  "dir": "CircularText",
+  "entry": "CircularText/CircularText.jsx",
+  "files": [
+   "CircularText.css",
+   "CircularText.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "click-spark",
+  "category": "animations",
+  "name": "Click Spark",
+  "dir": "ClickSpark",
+  "entry": "ClickSpark/ClickSpark.jsx",
+  "files": [
+   "ClickSpark.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "code-slots",
+  "category": "micro",
+  "name": "Code Slots",
+  "dir": "CodeSlots",
+  "entry": "CodeSlots/CodeSlots.jsx",
+  "files": [
+   "CodeSlots.css",
+   "CodeSlots.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "color-bends",
+  "category": "backgrounds",
+  "name": "Color Bends",
+  "dir": "ColorBends",
+  "entry": "ColorBends/ColorBends.jsx",
+  "files": [
+   "ColorBends.css",
+   "ColorBends.jsx"
+  ],
+  "deps": [
+   "three@^0.180.0"
+  ]
+ },
+ {
+  "slug": "comet-dial",
+  "category": "micro",
+  "name": "Comet Dial",
+  "dir": "CometDial",
+  "entry": "CometDial/CometDial.jsx",
+  "files": [
+   "CometDial.css",
+   "CometDial.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "count-up",
+  "category": "text-animations",
+  "name": "Count Up",
+  "dir": "CountUp",
+  "entry": "CountUp/CountUp.jsx",
+  "files": [
+   "CountUp.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "counter",
+  "category": "components",
+  "name": "Counter",
+  "dir": "Counter",
+  "entry": "Counter/Counter.jsx",
+  "files": [
+   "Counter.css",
+   "Counter.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "crosshair",
+  "category": "animations",
+  "name": "Crosshair",
+  "dir": "Crosshair",
+  "entry": "Crosshair/Crosshair.jsx",
+  "files": [
+   "Crosshair.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "crt-warp",
+  "category": "backgrounds",
+  "name": "CRT Warp",
+  "dir": "CRTWarp",
+  "entry": "CRTWarp/CRTWarp.jsx",
+  "files": [
+   "CRTWarp.css",
+   "CRTWarp.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "crystalized-ball",
+  "category": "animations",
+  "name": "Crystalized Ball",
+  "dir": "CrystalizedBall",
+  "entry": "CrystalizedBall/CrystalizedBall.jsx",
+  "files": [
+   "CrystalizedBall.css",
+   "CrystalizedBall.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11"
+  ]
+ },
+ {
+  "slug": "cubes",
+  "category": "animations",
+  "name": "Cubes",
+  "dir": "Cubes",
+  "entry": "Cubes/Cubes.jsx",
+  "files": [
+   "Cubes.css",
+   "Cubes.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "cursor-grid",
+  "category": "animations",
+  "name": "Cursor Grid",
+  "dir": "CursorGrid",
+  "entry": "CursorGrid/CursorGrid.jsx",
+  "files": [
+   "CursorGrid.css",
+   "CursorGrid.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "curved-input",
+  "category": "components",
+  "name": "Curved Input",
+  "dir": "CurvedInput",
+  "entry": "CurvedInput/CurvedInput.jsx",
+  "files": [
+   "CurvedInput.css",
+   "CurvedInput.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "curved-loop",
+  "category": "text-animations",
+  "name": "Curved Loop",
+  "dir": "CurvedLoop",
+  "entry": "CurvedLoop/CurvedLoop.jsx",
+  "files": [
+   "CurvedLoop.css",
+   "CurvedLoop.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "dark-veil",
+  "category": "backgrounds",
+  "name": "Dark Veil",
+  "dir": "DarkVeil",
+  "entry": "DarkVeil/DarkVeil.jsx",
+  "files": [
+   "DarkVeil.css",
+   "DarkVeil.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "decay-card",
+  "category": "components",
+  "name": "Decay Card",
+  "dir": "DecayCard",
+  "entry": "DecayCard/DecayCard.jsx",
+  "files": [
+   "DecayCard.css",
+   "DecayCard.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "decrypted-text",
+  "category": "text-animations",
+  "name": "Decrypted Text",
+  "dir": "DecryptedText",
+  "entry": "DecryptedText/DecryptedText.jsx",
+  "files": [
+   "DecryptedText.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "depth-carousel",
+  "category": "components",
+  "name": "Depth Carousel",
+  "dir": "DepthCarousel",
+  "entry": "DepthCarousel/DepthCarousel.jsx",
+  "files": [
+   "DepthCarousel.css",
+   "DepthCarousel.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "depth-text",
+  "category": "text-animations",
+  "name": "Depth Text",
+  "dir": "DepthText",
+  "entry": "DepthText/DepthText.jsx",
+  "files": [
+   "DepthText.css",
+   "DepthText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "dither",
+  "category": "backgrounds",
+  "name": "Dither",
+  "dir": "Dither",
+  "entry": "Dither/Dither.jsx",
+  "files": [
+   "Dither.css",
+   "Dither.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "dither-veil",
+  "category": "animations",
+  "name": "Dither Veil",
+  "dir": "DitherVeil",
+  "entry": "DitherVeil/DitherVeil.jsx",
+  "files": [
+   "DitherVeil.css",
+   "DitherVeil.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11"
+  ]
+ },
+ {
+  "slug": "dock",
+  "category": "components",
+  "name": "Dock",
+  "dir": "Dock",
+  "entry": "Dock/Dock.jsx",
+  "files": [
+   "Dock.css",
+   "Dock.jsx"
+  ],
+  "deps": [
+   "react-dom@^19.0.0"
+  ]
+ },
+ {
+  "slug": "dodge-field",
+  "category": "micro",
+  "name": "Dodge Field",
+  "dir": "DodgeField",
+  "entry": "DodgeField/DodgeField.jsx",
+  "files": [
+   "DodgeField.css",
+   "DodgeField.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "dome-gallery",
+  "category": "components",
+  "name": "Dome Gallery",
+  "dir": "DomeGallery",
+  "entry": "DomeGallery/DomeGallery.jsx",
+  "files": [
+   "DomeGallery.css",
+   "DomeGallery.jsx"
+  ],
+  "deps": [
+   "@use-gesture/react@^10.2.27"
+  ]
+ },
+ {
+  "slug": "dot-field",
+  "category": "backgrounds",
+  "name": "Dot Field",
+  "dir": "DotField",
+  "entry": "DotField/DotField.jsx",
+  "files": [
+   "DotField.css",
+   "DotField.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "dot-grid",
+  "category": "backgrounds",
+  "name": "Dot Grid",
+  "dir": "DotGrid",
+  "entry": "DotGrid/DotGrid.jsx",
+  "files": [
+   "DotGrid.css",
+   "DotGrid.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "drift-wall",
+  "category": "components",
+  "name": "Drift Wall",
+  "dir": "DriftWall",
+  "entry": "DriftWall/DriftWall.jsx",
+  "files": [
+   "DriftWall.css",
+   "DriftWall.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "echo-text",
+  "category": "text-animations",
+  "name": "Echo Text",
+  "dir": "EchoText",
+  "entry": "EchoText/EchoText.jsx",
+  "files": [
+   "EchoText.css",
+   "EchoText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "elastic-mesh",
+  "category": "animations",
+  "name": "Elastic Mesh",
+  "dir": "ElasticMesh",
+  "entry": "ElasticMesh/ElasticMesh.jsx",
+  "files": [
+   "ElasticMesh.css",
+   "ElasticMesh.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "elastic-slider",
+  "category": "components",
+  "name": "Elastic Slider",
+  "dir": "ElasticSlider",
+  "entry": "ElasticSlider/ElasticSlider.jsx",
+  "files": [
+   "ElasticSlider.css",
+   "ElasticSlider.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "electric-border",
+  "category": "animations",
+  "name": "Electric Border",
+  "dir": "ElectricBorder",
+  "entry": "ElectricBorder/ElectricBorder.jsx",
+  "files": [
+   "ElectricBorder.css",
+   "ElectricBorder.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "electric-logo",
+  "category": "animations",
+  "name": "Electric Logo",
+  "dir": "ElectricLogo",
+  "entry": "ElectricLogo/ElectricLogo.jsx",
+  "files": [
+   "ElectricLogo.css",
+   "ElectricLogo.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11"
+  ]
+ },
+ {
+  "slug": "fade-content",
+  "category": "animations",
+  "name": "Fade Content",
+  "dir": "FadeContent",
+  "entry": "FadeContent/FadeContent.jsx",
+  "files": [
+   "FadeContent.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "falling-text",
+  "category": "text-animations",
+  "name": "Falling Text",
+  "dir": "FallingText",
+  "entry": "FallingText/FallingText.jsx",
+  "files": [
+   "FallingText.css",
+   "FallingText.jsx"
+  ],
+  "deps": [
+   "matter-js@^0.20.0"
+  ]
+ },
+ {
+  "slug": "faulty-terminal",
+  "category": "backgrounds",
+  "name": "Faulty Terminal",
+  "dir": "FaultyTerminal",
+  "entry": "FaultyTerminal/FaultyTerminal.jsx",
+  "files": [
+   "FaultyTerminal.css",
+   "FaultyTerminal.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "ferrofluid",
+  "category": "backgrounds",
+  "name": "Ferrofluid",
+  "dir": "Ferrofluid",
+  "entry": "Ferrofluid/Ferrofluid.jsx",
+  "files": [
+   "Ferrofluid.css",
+   "Ferrofluid.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "flex-carousel",
+  "category": "components",
+  "name": "Flex Carousel",
+  "dir": "FlexCarousel",
+  "entry": "FlexCarousel/FlexCarousel.jsx",
+  "files": [
+   "FlexCarousel.css",
+   "FlexCarousel.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11"
+  ]
+ },
+ {
+  "slug": "flip-card",
+  "category": "micro",
+  "name": "Flip Card",
+  "dir": "FlipCard",
+  "entry": "FlipCard/FlipCard.jsx",
+  "files": [
+   "FlipCard.css",
+   "FlipCard.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "floating-lines",
+  "category": "backgrounds",
+  "name": "Floating Lines",
+  "dir": "FloatingLines",
+  "entry": "FloatingLines/FloatingLines.jsx",
+  "files": [
+   "FloatingLines.css",
+   "FloatingLines.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "flowing-menu",
+  "category": "components",
+  "name": "Flowing Menu",
+  "dir": "FlowingMenu",
+  "entry": "FlowingMenu/FlowingMenu.jsx",
+  "files": [
+   "FlowingMenu.css",
+   "FlowingMenu.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "fluid-glass",
+  "category": "components",
+  "name": "Fluid Glass",
+  "dir": "FluidGlass",
+  "entry": "FluidGlass/FluidGlass.jsx",
+  "files": [
+   "FluidGlass.css",
+   "FluidGlass.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "flux-lines",
+  "category": "backgrounds",
+  "name": "Flux Lines",
+  "dir": "FluxLines",
+  "entry": "FluxLines/FluxLines.jsx",
+  "files": [
+   "FluxLines.css",
+   "FluxLines.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "flying-posters",
+  "category": "components",
+  "name": "Flying Posters",
+  "dir": "FlyingPosters",
+  "entry": "FlyingPosters/FlyingPosters.jsx",
+  "files": [
+   "FlyingPosters.css",
+   "FlyingPosters.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "fold-text",
+  "category": "text-animations",
+  "name": "Fold Text",
+  "dir": "FoldText",
+  "entry": "FoldText/FoldText.jsx",
+  "files": [
+   "FoldText.css",
+   "FoldText.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "folder",
+  "category": "components",
+  "name": "Folder",
+  "dir": "Folder",
+  "entry": "Folder/Folder.jsx",
+  "files": [
+   "Folder.css",
+   "Folder.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "folder-float",
+  "category": "micro",
+  "name": "Folder Float",
+  "dir": "FolderFloat",
+  "entry": "FolderFloat/FolderFloat.jsx",
+  "files": [
+   "FolderFloat.css",
+   "FolderFloat.jsx"
+  ],
+  "deps": [
+   "matter-js@^0.20.0"
+  ]
+ },
+ {
+  "slug": "fuse-button",
+  "category": "micro",
+  "name": "Fuse Button",
+  "dir": "FuseButton",
+  "entry": "FuseButton/FuseButton.jsx",
+  "files": [
+   "FuseButton.css",
+   "FuseButton.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "fuzzy-text",
+  "category": "text-animations",
+  "name": "Fuzzy Text",
+  "dir": "FuzzyText",
+  "entry": "FuzzyText/FuzzyText.jsx",
+  "files": [
+   "FuzzyText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "galaxy",
+  "category": "backgrounds",
+  "name": "Galaxy",
+  "dir": "Galaxy",
+  "entry": "Galaxy/Galaxy.jsx",
+  "files": [
+   "Galaxy.css",
+   "Galaxy.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "ghost-cursor",
+  "category": "animations",
+  "name": "Ghost Cursor",
+  "dir": "GhostCursor",
+  "entry": "GhostCursor/GhostCursor.jsx",
+  "files": [
+   "GhostCursor.css",
+   "GhostCursor.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "ghost-fibers",
+  "category": "backgrounds",
+  "name": "Ghost Fibers",
+  "dir": "GhostFibers",
+  "entry": "GhostFibers/GhostFibers.jsx",
+  "files": [
+   "GhostFibers.css",
+   "GhostFibers.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "glare-hover",
+  "category": "animations",
+  "name": "Glare Hover",
+  "dir": "GlareHover",
+  "entry": "GlareHover/GlareHover.jsx",
+  "files": [
+   "GlareHover.css",
+   "GlareHover.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "glass-icons",
+  "category": "components",
+  "name": "Glass Icons",
+  "dir": "GlassIcons",
+  "entry": "GlassIcons/GlassIcons.jsx",
+  "files": [
+   "GlassIcons.css",
+   "GlassIcons.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "glass-surface",
+  "category": "components",
+  "name": "Glass Surface",
+  "dir": "GlassSurface",
+  "entry": "GlassSurface/GlassSurface.jsx",
+  "files": [
+   "GlassSurface.css",
+   "GlassSurface.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "glide-select",
+  "category": "micro",
+  "name": "Glide Select",
+  "dir": "GlideSelect",
+  "entry": "GlideSelect/GlideSelect.jsx",
+  "files": [
+   "GlideSelect.css",
+   "GlideSelect.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "glitch-text",
+  "category": "text-animations",
+  "name": "Glitch Text",
+  "dir": "GlitchText",
+  "entry": "GlitchText/GlitchText.jsx",
+  "files": [
+   "GlitchText.css",
+   "GlitchText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "glow-cursor",
+  "category": "animations",
+  "name": "Glow Cursor",
+  "dir": "GlowCursor",
+  "entry": "GlowCursor/GlowCursor.jsx",
+  "files": [
+   "GlowCursor.css",
+   "GlowCursor.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "gooey-nav",
+  "category": "components",
+  "name": "Gooey Nav",
+  "dir": "GooeyNav",
+  "entry": "GooeyNav/GooeyNav.jsx",
+  "files": [
+   "GooeyNav.css",
+   "GooeyNav.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "gradient-ascii",
+  "category": "backgrounds",
+  "name": "Gradient ASCII",
+  "dir": "GradientASCII",
+  "entry": "GradientASCII/GradientASCII.jsx",
+  "files": [
+   "GradientASCII.css",
+   "GradientASCII.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "gradient-blinds",
+  "category": "backgrounds",
+  "name": "Gradient Blinds",
+  "dir": "GradientBlinds",
+  "entry": "GradientBlinds/GradientBlinds.jsx",
+  "files": [
+   "GradientBlinds.css",
+   "GradientBlinds.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "gradient-text",
+  "category": "text-animations",
+  "name": "Gradient Text",
+  "dir": "GradientText",
+  "entry": "GradientText/GradientText.jsx",
+  "files": [
+   "GradientText.css",
+   "GradientText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "gradient-waves",
+  "category": "backgrounds",
+  "name": "Gradient Waves",
+  "dir": "GradientWaves",
+  "entry": "GradientWaves/GradientWaves.jsx",
+  "files": [
+   "GradientWaves.css",
+   "GradientWaves.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "gradual-blur",
+  "category": "animations",
+  "name": "Gradual Blur",
+  "dir": "GradualBlur",
+  "entry": "GradualBlur/GradualBlur.jsx",
+  "files": [
+   "GradualBlur.css",
+   "GradualBlur.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "grainient",
+  "category": "backgrounds",
+  "name": "Grainient",
+  "dir": "Grainient",
+  "entry": "Grainient/Grainient.jsx",
+  "files": [
+   "Grainient.css",
+   "Grainient.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "grid-distortion",
+  "category": "backgrounds",
+  "name": "Grid Distortion",
+  "dir": "GridDistortion",
+  "entry": "GridDistortion/GridDistortion.jsx",
+  "files": [
+   "GridDistortion.css",
+   "GridDistortion.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "grid-motion",
+  "category": "backgrounds",
+  "name": "Grid Motion",
+  "dir": "GridMotion",
+  "entry": "GridMotion/GridMotion.jsx",
+  "files": [
+   "GridMotion.css",
+   "GridMotion.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "grid-scan",
+  "category": "backgrounds",
+  "name": "Grid Scan",
+  "dir": "GridScan",
+  "entry": "GridScan/GridScan.jsx",
+  "files": [
+   "GridScan.css",
+   "GridScan.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "halftone-reveal",
+  "category": "animations",
+  "name": "Halftone Reveal",
+  "dir": "HalftoneReveal",
+  "entry": "HalftoneReveal/HalftoneReveal.jsx",
+  "files": [
+   "HalftoneReveal.css",
+   "HalftoneReveal.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "heatwave",
+  "category": "backgrounds",
+  "name": "Heatwave",
+  "dir": "Heatwave",
+  "entry": "Heatwave/Heatwave.jsx",
+  "files": [
+   "Heatwave.css",
+   "Heatwave.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "hold-button",
+  "category": "micro",
+  "name": "Hold Button",
+  "dir": "HoldButton",
+  "entry": "HoldButton/HoldButton.jsx",
+  "files": [
+   "HoldButton.css",
+   "HoldButton.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "holo-card",
+  "category": "components",
+  "name": "Holo Card",
+  "dir": "HoloCard",
+  "entry": "HoloCard/HoloCard.jsx",
+  "files": [
+   "HoloCard.css",
+   "HoloCard.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "holo-mosaic",
+  "category": "backgrounds",
+  "name": "Holo Mosaic",
+  "dir": "HoloMosaic",
+  "entry": "HoloMosaic/HoloMosaic.jsx",
+  "files": [
+   "HoloMosaic.css",
+   "HoloMosaic.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "hyperspeed",
+  "category": "backgrounds",
+  "name": "Hyperspeed",
+  "dir": "Hyperspeed",
+  "entry": "Hyperspeed/Hyperspeed.jsx",
+  "files": [
+   "Hyperspeed.css",
+   "Hyperspeed.jsx"
+  ],
+  "deps": [
+   "three@^0.180.0"
+  ]
+ },
+ {
+  "slug": "image-trail",
+  "category": "animations",
+  "name": "Image Trail",
+  "dir": "ImageTrail",
+  "entry": "ImageTrail/ImageTrail.jsx",
+  "files": [
+   "ImageTrail.css",
+   "ImageTrail.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "infinite-menu",
+  "category": "components",
+  "name": "Infinite Menu",
+  "dir": "InfiniteMenu",
+  "entry": "InfiniteMenu/InfiniteMenu.jsx",
+  "files": [
+   "InfiniteMenu.css",
+   "InfiniteMenu.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "infinite-spiral",
+  "category": "components",
+  "name": "Infinite Spiral",
+  "dir": "InfiniteSpiral",
+  "entry": "InfiniteSpiral/InfiniteSpiral.jsx",
+  "files": [
+   "InfiniteSpiral.css",
+   "InfiniteSpiral.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "iridescence",
+  "category": "backgrounds",
+  "name": "Iridescence",
+  "dir": "Iridescence",
+  "entry": "Iridescence/Iridescence.jsx",
+  "files": [
+   "Iridescence.css",
+   "Iridescence.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "jelly-radio",
+  "category": "micro",
+  "name": "Jelly Radio",
+  "dir": "JellyRadio",
+  "entry": "JellyRadio/JellyRadio.jsx",
+  "files": [
+   "JellyRadio.css",
+   "JellyRadio.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "lanyard",
+  "category": "components",
+  "name": "Lanyard",
+  "dir": "Lanyard",
+  "entry": "Lanyard/Lanyard.jsx",
+  "files": [
+   "Lanyard.css",
+   "Lanyard.jsx"
+  ],
+  "deps": [
+   "three@^0.180.0"
+  ]
+ },
+ {
+  "slug": "laser-flow",
+  "category": "animations",
+  "name": "Laser Flow",
+  "dir": "LaserFlow",
+  "entry": "LaserFlow/LaserFlow.jsx",
+  "files": [
+   "LaserFlow.css",
+   "LaserFlow.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "lattice-loader",
+  "category": "micro",
+  "name": "Lattice Loader",
+  "dir": "LatticeLoader",
+  "entry": "LatticeLoader/LatticeLoader.jsx",
+  "files": [
+   "LatticeLoader.css",
+   "LatticeLoader.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "letter-glitch",
+  "category": "backgrounds",
+  "name": "Letter Glitch",
+  "dir": "LetterGlitch",
+  "entry": "LetterGlitch/LetterGlitch.jsx",
+  "files": [
+   "LetterGlitch.css",
+   "LetterGlitch.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "light-pillar",
+  "category": "backgrounds",
+  "name": "Light Pillar",
+  "dir": "LightPillar",
+  "entry": "LightPillar/LightPillar.jsx",
+  "files": [
+   "LightPillar.css",
+   "LightPillar.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "light-rays",
+  "category": "backgrounds",
+  "name": "Light Rays",
+  "dir": "LightRays",
+  "entry": "LightRays/LightRays.jsx",
+  "files": [
+   "LightRays.css",
+   "LightRays.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "light-tunnel",
+  "category": "backgrounds",
+  "name": "Light Tunnel",
+  "dir": "LightTunnel",
+  "entry": "LightTunnel/LightTunnel.jsx",
+  "files": [
+   "LightTunnel.css",
+   "LightTunnel.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "lightfall",
+  "category": "backgrounds",
+  "name": "Lightfall",
+  "dir": "Lightfall",
+  "entry": "Lightfall/Lightfall.jsx",
+  "files": [
+   "Lightfall.css",
+   "Lightfall.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "lightning",
+  "category": "backgrounds",
+  "name": "Lightning",
+  "dir": "Lightning",
+  "entry": "Lightning/Lightning.jsx",
+  "files": [
+   "Lightning.css",
+   "Lightning.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "line-sidebar",
+  "category": "components",
+  "name": "Line Sidebar",
+  "dir": "LineSidebar",
+  "entry": "LineSidebar/LineSidebar.jsx",
+  "files": [
+   "LineSidebar.css",
+   "LineSidebar.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "line-spiral",
+  "category": "backgrounds",
+  "name": "Line Spiral",
+  "dir": "LineSpiral",
+  "entry": "LineSpiral/LineSpiral.jsx",
+  "files": [
+   "LineSpiral.css",
+   "LineSpiral.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "line-waves",
+  "category": "backgrounds",
+  "name": "Line Waves",
+  "dir": "LineWaves",
+  "entry": "LineWaves/LineWaves.jsx",
+  "files": [
+   "LineWaves.css",
+   "LineWaves.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "liquid-chrome",
+  "category": "backgrounds",
+  "name": "Liquid Chrome",
+  "dir": "LiquidChrome",
+  "entry": "LiquidChrome/LiquidChrome.jsx",
+  "files": [
+   "LiquidChrome.css",
+   "LiquidChrome.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "liquid-ether",
+  "category": "backgrounds",
+  "name": "Liquid Ether",
+  "dir": "LiquidEther",
+  "entry": "LiquidEther/LiquidEther.jsx",
+  "files": [
+   "LiquidEther.css",
+   "LiquidEther.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "logo-loop",
+  "category": "animations",
+  "name": "Logo Loop",
+  "dir": "LogoLoop",
+  "entry": "LogoLoop/LogoLoop.jsx",
+  "files": [
+   "LogoLoop.css",
+   "LogoLoop.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "magic-bento",
+  "category": "components",
+  "name": "Magic Bento",
+  "dir": "MagicBento",
+  "entry": "MagicBento/MagicBento.jsx",
+  "files": [
+   "MagicBento.css",
+   "MagicBento.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "magic-rings",
+  "category": "backgrounds",
+  "name": "Magic Rings",
+  "dir": "MagicRings",
+  "entry": "MagicRings/MagicRings.jsx",
+  "files": [
+   "MagicRings.css",
+   "MagicRings.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "magnet",
+  "category": "animations",
+  "name": "Magnet",
+  "dir": "Magnet",
+  "entry": "Magnet/Magnet.jsx",
+  "files": [
+   "Magnet.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "magnet-lines",
+  "category": "backgrounds",
+  "name": "Magnet Lines",
+  "dir": "MagnetLines",
+  "entry": "MagnetLines/MagnetLines.jsx",
+  "files": [
+   "MagnetLines.css",
+   "MagnetLines.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "masked-heading",
+  "category": "text-animations",
+  "name": "Masked Heading",
+  "dir": "MaskedHeading",
+  "entry": "MaskedHeading/MaskedHeading.jsx",
+  "files": [
+   "MaskedHeading.css",
+   "MaskedHeading.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "masonry",
+  "category": "components",
+  "name": "Masonry",
+  "dir": "Masonry",
+  "entry": "Masonry/Masonry.jsx",
+  "files": [
+   "Masonry.css",
+   "Masonry.jsx"
+  ],
+  "deps": [
+   "react-dom@^19.0.0",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "meta-balls",
+  "category": "animations",
+  "name": "Meta Balls",
+  "dir": "MetaBalls",
+  "entry": "MetaBalls/MetaBalls.jsx",
+  "files": [
+   "MetaBalls.css",
+   "MetaBalls.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "metallic-paint",
+  "category": "animations",
+  "name": "Metallic Paint",
+  "dir": "MetallicPaint",
+  "entry": "MetallicPaint/MetallicPaint.jsx",
+  "files": [
+   "MetallicPaint.css",
+   "MetallicPaint.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "micro-slats",
+  "category": "backgrounds",
+  "name": "Micro Slats",
+  "dir": "MicroSlats",
+  "entry": "MicroSlats/MicroSlats.jsx",
+  "files": [
+   "MicroSlats.css",
+   "MicroSlats.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11"
+  ]
+ },
+ {
+  "slug": "model-viewer",
+  "category": "components",
+  "name": "Model Viewer",
+  "dir": "ModelViewer",
+  "entry": "ModelViewer/ModelViewer.jsx",
+  "files": [
+   "ModelViewer.jsx"
+  ],
+  "deps": [
+   "@react-three/fiber@^9.3.0",
+   "@react-three/drei@^10.7.4",
+   "three@^0.180.0"
+  ]
+ },
+ {
+  "slug": "molten-metal",
+  "category": "backgrounds",
+  "name": "Molten Metal",
+  "dir": "MoltenMetal",
+  "entry": "MoltenMetal/MoltenMetal.jsx",
+  "files": [
+   "MoltenMetal.css",
+   "MoltenMetal.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "morph-slider",
+  "category": "components",
+  "name": "Morph Slider",
+  "dir": "MorphSlider",
+  "entry": "MorphSlider/MorphSlider.jsx",
+  "files": [
+   "MorphSlider.css",
+   "MorphSlider.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11",
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "neon-glyphs",
+  "category": "backgrounds",
+  "name": "Neon Glyphs",
+  "dir": "NeonGlyphs",
+  "entry": "NeonGlyphs/NeonGlyphs.jsx",
+  "files": [
+   "NeonGlyphs.css",
+   "NeonGlyphs.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "neon-logo",
+  "category": "animations",
+  "name": "Neon Logo",
+  "dir": "NeonLogo",
+  "entry": "NeonLogo/NeonLogo.jsx",
+  "files": [
+   "NeonLogo.css",
+   "NeonLogo.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "noise",
+  "category": "animations",
+  "name": "Noise",
+  "dir": "Noise",
+  "entry": "Noise/Noise.jsx",
+  "files": [
+   "Noise.css",
+   "Noise.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "option-wheel",
+  "category": "components",
+  "name": "Option Wheel",
+  "dir": "OptionWheel",
+  "entry": "OptionWheel/OptionWheel.jsx",
+  "files": [
+   "OptionWheel.css",
+   "OptionWheel.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "orb",
+  "category": "backgrounds",
+  "name": "Orb",
+  "dir": "Orb",
+  "entry": "Orb/Orb.jsx",
+  "files": [
+   "Orb.css",
+   "Orb.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "orbit-images",
+  "category": "animations",
+  "name": "Orbit Images",
+  "dir": "OrbitImages",
+  "entry": "OrbitImages/OrbitImages.jsx",
+  "files": [
+   "OrbitImages.css",
+   "OrbitImages.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "paper-crumple",
+  "category": "micro",
+  "name": "Paper Crumple",
+  "dir": "PaperCrumple",
+  "entry": "PaperCrumple/PaperCrumple.jsx",
+  "files": [
+   "PaperCrumple.css",
+   "PaperCrumple.jsx"
+  ],
+  "deps": [
+   "three@^0.180.0"
+  ]
+ },
+ {
+  "slug": "particle-text",
+  "category": "text-animations",
+  "name": "Particle Text",
+  "dir": "ParticleText",
+  "entry": "ParticleText/ParticleText.jsx",
+  "files": [
+   "ParticleText.css",
+   "ParticleText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "particles",
+  "category": "backgrounds",
+  "name": "Particles",
+  "dir": "Particles",
+  "entry": "Particles/Particles.jsx",
+  "files": [
+   "Particles.css",
+   "Particles.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "pattern-waves",
+  "category": "backgrounds",
+  "name": "Pattern Waves",
+  "dir": "PatternWaves",
+  "entry": "PatternWaves/PatternWaves.jsx",
+  "files": [
+   "PatternWaves.css",
+   "PatternWaves.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11"
+  ]
+ },
+ {
+  "slug": "peek-rating",
+  "category": "micro",
+  "name": "Peek Rating",
+  "dir": "PeekRating",
+  "entry": "PeekRating/PeekRating.jsx",
+  "files": [
+   "PeekRating.css",
+   "PeekRating.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "pill-nav",
+  "category": "components",
+  "name": "Pill Nav",
+  "dir": "PillNav",
+  "entry": "PillNav/PillNav.jsx",
+  "files": [
+   "PillNav.css",
+   "PillNav.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "pixel-blast",
+  "category": "backgrounds",
+  "name": "Pixel Blast",
+  "dir": "PixelBlast",
+  "entry": "PixelBlast/PixelBlast.jsx",
+  "files": [
+   "PixelBlast.css",
+   "PixelBlast.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "pixel-card",
+  "category": "components",
+  "name": "Pixel Card",
+  "dir": "PixelCard",
+  "entry": "PixelCard/PixelCard.jsx",
+  "files": [
+   "PixelCard.css",
+   "PixelCard.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "pixel-snow",
+  "category": "backgrounds",
+  "name": "Pixel Snow",
+  "dir": "PixelSnow",
+  "entry": "PixelSnow/PixelSnow.jsx",
+  "files": [
+   "PixelSnow.css",
+   "PixelSnow.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "pixel-swap",
+  "category": "animations",
+  "name": "Pixel Swap",
+  "dir": "PixelSwap",
+  "entry": "PixelSwap/PixelSwap.jsx",
+  "files": [
+   "PixelSwap.css",
+   "PixelSwap.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "pixel-trail",
+  "category": "animations",
+  "name": "Pixel Trail",
+  "dir": "PixelTrail",
+  "entry": "PixelTrail/PixelTrail.jsx",
+  "files": [
+   "PixelTrail.css",
+   "PixelTrail.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "pixel-transition",
+  "category": "animations",
+  "name": "Pixel Transition",
+  "dir": "PixelTransition",
+  "entry": "PixelTransition/PixelTransition.jsx",
+  "files": [
+   "PixelTransition.css",
+   "PixelTransition.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "plasma",
+  "category": "backgrounds",
+  "name": "Plasma",
+  "dir": "Plasma",
+  "entry": "Plasma/Plasma.jsx",
+  "files": [
+   "Plasma.css",
+   "Plasma.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "plasma-wave",
+  "category": "backgrounds",
+  "name": "Plasma Wave",
+  "dir": "PlasmaWave",
+  "entry": "PlasmaWave/PlasmaWave.jsx",
+  "files": [
+   "PlasmaWave.css",
+   "PlasmaWave.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "prism",
+  "category": "backgrounds",
+  "name": "Prism",
+  "dir": "Prism",
+  "entry": "Prism/Prism.jsx",
+  "files": [
+   "Prism.css",
+   "Prism.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "prismatic-burst",
+  "category": "backgrounds",
+  "name": "Prismatic Burst",
+  "dir": "PrismaticBurst",
+  "entry": "PrismaticBurst/PrismaticBurst.jsx",
+  "files": [
+   "PrismaticBurst.css",
+   "PrismaticBurst.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "profile-card",
+  "category": "components",
+  "name": "Profile Card",
+  "dir": "ProfileCard",
+  "entry": "ProfileCard/ProfileCard.jsx",
+  "files": [
+   "ProfileCard.css",
+   "ProfileCard.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "prompt-bar",
+  "category": "micro",
+  "name": "Prompt Bar",
+  "dir": "PromptBar",
+  "entry": "PromptBar/PromptBar.jsx",
+  "files": [
+   "PromptBar.css",
+   "PromptBar.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "pulse-heart",
+  "category": "micro",
+  "name": "Pulse Heart",
+  "dir": "PulseHeart",
+  "entry": "PulseHeart/PulseHeart.jsx",
+  "files": [
+   "PulseHeart.css",
+   "PulseHeart.jsx"
+  ],
+  "deps": [
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "radar",
+  "category": "backgrounds",
+  "name": "Radar",
+  "dir": "Radar",
+  "entry": "Radar/Radar.jsx",
+  "files": [
+   "Radar.css",
+   "Radar.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "refine-frame",
+  "category": "micro",
+  "name": "Refine Frame",
+  "dir": "RefineFrame",
+  "entry": "RefineFrame/RefineFrame.jsx",
+  "files": [
+   "RefineFrame.css",
+   "RefineFrame.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "reflective-card",
+  "category": "components",
+  "name": "Reflective Card",
+  "dir": "ReflectiveCard",
+  "entry": "ReflectiveCard/ReflectiveCard.jsx",
+  "files": [
+   "ReflectiveCard.css",
+   "ReflectiveCard.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "ribbons",
+  "category": "animations",
+  "name": "Ribbons",
+  "dir": "Ribbons",
+  "entry": "Ribbons/Ribbons.jsx",
+  "files": [
+   "Ribbons.css",
+   "Ribbons.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "ripple-distortion",
+  "category": "animations",
+  "name": "Ripple Distortion",
+  "dir": "RippleDistortion",
+  "entry": "RippleDistortion/RippleDistortion.jsx",
+  "files": [
+   "RippleDistortion.css",
+   "RippleDistortion.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11"
+  ]
+ },
+ {
+  "slug": "ripple-grid",
+  "category": "backgrounds",
+  "name": "Ripple Grid",
+  "dir": "RippleGrid",
+  "entry": "RippleGrid/RippleGrid.jsx",
+  "files": [
+   "RippleGrid.css",
+   "RippleGrid.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "rotating-text",
+  "category": "text-animations",
+  "name": "Rotating Text",
+  "dir": "RotatingText",
+  "entry": "RotatingText/RotatingText.jsx",
+  "files": [
+   "RotatingText.css",
+   "RotatingText.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "rubber-segment",
+  "category": "micro",
+  "name": "Rubber Segment",
+  "dir": "RubberSegment",
+  "entry": "RubberSegment/RubberSegment.jsx",
+  "files": [
+   "RubberSegment.css",
+   "RubberSegment.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "scanner",
+  "category": "backgrounds",
+  "name": "Scanner",
+  "dir": "Scanner",
+  "entry": "Scanner/Scanner.jsx",
+  "files": [
+   "Scanner.css",
+   "Scanner.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "scrambled-text",
+  "category": "text-animations",
+  "name": "Scrambled Text",
+  "dir": "ScrambledText",
+  "entry": "ScrambledText/ScrambledText.jsx",
+  "files": [
+   "ScrambledText.css",
+   "ScrambledText.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "scroll-expand",
+  "category": "animations",
+  "name": "Scroll Expand",
+  "dir": "ScrollExpand",
+  "entry": "ScrollExpand/ScrollExpand.jsx",
+  "files": [
+   "ScrollExpand.css",
+   "ScrollExpand.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "scroll-float",
+  "category": "text-animations",
+  "name": "Scroll Float",
+  "dir": "ScrollFloat",
+  "entry": "ScrollFloat/ScrollFloat.jsx",
+  "files": [
+   "ScrollFloat.css",
+   "ScrollFloat.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "scroll-reveal",
+  "category": "text-animations",
+  "name": "Scroll Reveal",
+  "dir": "ScrollReveal",
+  "entry": "ScrollReveal/ScrollReveal.jsx",
+  "files": [
+   "ScrollReveal.css",
+   "ScrollReveal.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "scroll-stack",
+  "category": "components",
+  "name": "Scroll Stack",
+  "dir": "ScrollStack",
+  "entry": "ScrollStack/ScrollStack.jsx",
+  "files": [
+   "ScrollStack.css",
+   "ScrollStack.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "scroll-velocity",
+  "category": "text-animations",
+  "name": "Scroll Velocity",
+  "dir": "ScrollVelocity",
+  "entry": "ScrollVelocity/ScrollVelocity.jsx",
+  "files": [
+   "ScrollVelocity.css",
+   "ScrollVelocity.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "scrub-field",
+  "category": "micro",
+  "name": "Scrub Field",
+  "dir": "ScrubField",
+  "entry": "ScrubField/ScrubField.jsx",
+  "files": [
+   "ScrubField.css",
+   "ScrubField.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "shape-blur",
+  "category": "animations",
+  "name": "Shape Blur",
+  "dir": "ShapeBlur",
+  "entry": "ShapeBlur/ShapeBlur.jsx",
+  "files": [
+   "ShapeBlur.css",
+   "ShapeBlur.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "shape-grid",
+  "category": "backgrounds",
+  "name": "Shape Grid",
+  "dir": "ShapeGrid",
+  "entry": "ShapeGrid/ShapeGrid.jsx",
+  "files": [
+   "ShapeGrid.css",
+   "ShapeGrid.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "shape-waves",
+  "category": "backgrounds",
+  "name": "Shape Waves",
+  "dir": "ShapeWaves",
+  "entry": "ShapeWaves/ShapeWaves.jsx",
+  "files": [
+   "ShapeWaves.css",
+   "ShapeWaves.jsx"
+  ],
+  "deps": [
+   "vgpu@^0.3.1"
+  ]
+ },
+ {
+  "slug": "shiny-text",
+  "category": "text-animations",
+  "name": "Shiny Text",
+  "dir": "ShinyText",
+  "entry": "ShinyText/ShinyText.jsx",
+  "files": [
+   "ShinyText.css",
+   "ShinyText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "shredder",
+  "category": "micro",
+  "name": "Shredder",
+  "dir": "Shredder",
+  "entry": "Shredder/Shredder.jsx",
+  "files": [
+   "Shredder.css",
+   "Shredder.jsx"
+  ],
+  "deps": [
+   "react-dom@^19.0.0"
+  ]
+ },
+ {
+  "slug": "shuffle",
+  "category": "text-animations",
+  "name": "Shuffle",
+  "dir": "Shuffle",
+  "entry": "Shuffle/Shuffle.jsx",
+  "files": [
+   "Shuffle.css",
+   "Shuffle.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0",
+   "@gsap/react@^2.1.2"
+  ]
+ },
+ {
+  "slug": "side-rays",
+  "category": "backgrounds",
+  "name": "Side Rays",
+  "dir": "SideRays",
+  "entry": "SideRays/SideRays.jsx",
+  "files": [
+   "SideRays.css",
+   "SideRays.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "silk",
+  "category": "backgrounds",
+  "name": "Silk",
+  "dir": "Silk",
+  "entry": "Silk/Silk.jsx",
+  "files": [
+   "Silk.css",
+   "Silk.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "sliced-waves",
+  "category": "backgrounds",
+  "name": "Sliced Waves",
+  "dir": "SlicedWaves",
+  "entry": "SlicedWaves/SlicedWaves.jsx",
+  "files": [
+   "SlicedWaves.css",
+   "SlicedWaves.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "slide-commit",
+  "category": "micro",
+  "name": "Slide Commit",
+  "dir": "SlideCommit",
+  "entry": "SlideCommit/SlideCommit.jsx",
+  "files": [
+   "SlideCommit.css",
+   "SlideCommit.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "sling-button",
+  "category": "micro",
+  "name": "Sling Button",
+  "dir": "SlingButton",
+  "entry": "SlingButton/SlingButton.jsx",
+  "files": [
+   "SlingButton.css",
+   "SlingButton.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "slosh-gauge",
+  "category": "micro",
+  "name": "Slosh Gauge",
+  "dir": "SloshGauge",
+  "entry": "SloshGauge/SloshGauge.jsx",
+  "files": [
+   "SloshGauge.css",
+   "SloshGauge.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "soft-aurora",
+  "category": "backgrounds",
+  "name": "Soft Aurora",
+  "dir": "SoftAurora",
+  "entry": "SoftAurora/SoftAurora.jsx",
+  "files": [
+   "SoftAurora.css",
+   "SoftAurora.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "specular-button",
+  "category": "components",
+  "name": "Specular Button",
+  "dir": "SpecularButton",
+  "entry": "SpecularButton/SpecularButton.jsx",
+  "files": [
+   "SpecularButton.css",
+   "SpecularButton.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "splash-cursor",
+  "category": "animations",
+  "name": "Splash Cursor",
+  "dir": "SplashCursor",
+  "entry": "SplashCursor/SplashCursor.jsx",
+  "files": [
+   "SplashCursor.css",
+   "SplashCursor.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "split-flap-text",
+  "category": "text-animations",
+  "name": "Split Flap Text",
+  "dir": "SplitFlapText",
+  "entry": "SplitFlapText/SplitFlapText.jsx",
+  "files": [
+   "SplitFlapText.css",
+   "SplitFlapText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "split-text",
+  "category": "text-animations",
+  "name": "Split Text",
+  "dir": "SplitText",
+  "entry": "SplitText/SplitText.jsx",
+  "files": [
+   "SplitText.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0",
+   "@gsap/react@^2.1.2"
+  ]
+ },
+ {
+  "slug": "spotlight-card",
+  "category": "components",
+  "name": "Spotlight Card",
+  "dir": "SpotlightCard",
+  "entry": "SpotlightCard/SpotlightCard.jsx",
+  "files": [
+   "SpotlightCard.css",
+   "SpotlightCard.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "spring-check",
+  "category": "micro",
+  "name": "Spring Check",
+  "dir": "SpringCheck",
+  "entry": "SpringCheck/SpringCheck.jsx",
+  "files": [
+   "SpringCheck.css",
+   "SpringCheck.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "squish-switch",
+  "category": "micro",
+  "name": "Squish Switch",
+  "dir": "SquishSwitch",
+  "entry": "SquishSwitch/SquishSwitch.jsx",
+  "files": [
+   "SquishSwitch.css",
+   "SquishSwitch.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "stack",
+  "category": "components",
+  "name": "Stack",
+  "dir": "Stack",
+  "entry": "Stack/Stack.jsx",
+  "files": [
+   "Stack.css",
+   "Stack.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "staggered-menu",
+  "category": "components",
+  "name": "Staggered Menu",
+  "dir": "StaggeredMenu",
+  "entry": "StaggeredMenu/StaggeredMenu.jsx",
+  "files": [
+   "StaggeredMenu.css",
+   "StaggeredMenu.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "star-border",
+  "category": "animations",
+  "name": "Star Border",
+  "dir": "StarBorder",
+  "entry": "StarBorder/StarBorder.jsx",
+  "files": [
+   "StarBorder.css",
+   "StarBorder.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "status-mark",
+  "category": "micro",
+  "name": "Status Mark",
+  "dir": "StatusMark",
+  "entry": "StatusMark/StatusMark.jsx",
+  "files": [
+   "StatusMark.css",
+   "StatusMark.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "stepper",
+  "category": "components",
+  "name": "Stepper",
+  "dir": "Stepper",
+  "entry": "Stepper/Stepper.jsx",
+  "files": [
+   "Stepper.css",
+   "Stepper.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "sticker-peel",
+  "category": "animations",
+  "name": "Sticker Peel",
+  "dir": "StickerPeel",
+  "entry": "StickerPeel/StickerPeel.jsx",
+  "files": [
+   "StickerPeel.css",
+   "StickerPeel.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "strands",
+  "category": "animations",
+  "name": "Strands",
+  "dir": "Strands",
+  "entry": "Strands/Strands.jsx",
+  "files": [
+   "Strands.css",
+   "Strands.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "stroke-text",
+  "category": "text-animations",
+  "name": "Stroke Text",
+  "dir": "StrokeText",
+  "entry": "StrokeText/StrokeText.jsx",
+  "files": [
+   "StrokeText.css",
+   "StrokeText.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "swarm-cursor",
+  "category": "animations",
+  "name": "Swarm Cursor",
+  "dir": "SwarmCursor",
+  "entry": "SwarmCursor/SwarmCursor.jsx",
+  "files": [
+   "SwarmCursor.css",
+   "SwarmCursor.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "swipe-row",
+  "category": "micro",
+  "name": "Swipe Row",
+  "dir": "SwipeRow",
+  "entry": "SwipeRow/SwipeRow.jsx",
+  "files": [
+   "SwipeRow.css",
+   "SwipeRow.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "swipe-toast",
+  "category": "micro",
+  "name": "Swipe Toast",
+  "dir": "SwipeToast",
+  "entry": "SwipeToast/SwipeToast.jsx",
+  "files": [
+   "SwipeToast.css",
+   "SwipeToast.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "target-cursor",
+  "category": "animations",
+  "name": "Target Cursor",
+  "dir": "TargetCursor",
+  "entry": "TargetCursor/TargetCursor.jsx",
+  "files": [
+   "TargetCursor.css",
+   "TargetCursor.jsx"
+  ],
+  "deps": [
+   "react-dom@^19.0.0"
+  ]
+ },
+ {
+  "slug": "tear-ticket",
+  "category": "micro",
+  "name": "Tear Ticket",
+  "dir": "TearTicket",
+  "entry": "TearTicket/TearTicket.jsx",
+  "files": [
+   "TearTicket.css",
+   "TearTicket.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "tech-text",
+  "category": "text-animations",
+  "name": "Tech Text",
+  "dir": "TechText",
+  "entry": "TechText/TechText.jsx",
+  "files": [
+   "TechText.css",
+   "TechText.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "text-cursor",
+  "category": "text-animations",
+  "name": "Text Cursor",
+  "dir": "TextCursor",
+  "entry": "TextCursor/TextCursor.jsx",
+  "files": [
+   "TextCursor.css",
+   "TextCursor.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "text-loop",
+  "category": "text-animations",
+  "name": "Text Loop",
+  "dir": "TextLoop",
+  "entry": "TextLoop/TextLoop.jsx",
+  "files": [
+   "TextLoop.css",
+   "TextLoop.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "text-pressure",
+  "category": "text-animations",
+  "name": "Text Pressure",
+  "dir": "TextPressure",
+  "entry": "TextPressure/TextPressure.jsx",
+  "files": [
+   "TextPressure.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "text-type",
+  "category": "text-animations",
+  "name": "Text Type",
+  "dir": "TextType",
+  "entry": "TextType/TextType.jsx",
+  "files": [
+   "TextType.css",
+   "TextType.jsx"
+  ],
+  "deps": [
+   "gsap@^3.13.0"
+  ]
+ },
+ {
+  "slug": "thought-line",
+  "category": "micro",
+  "name": "Thought Line",
+  "dir": "ThoughtLine",
+  "entry": "ThoughtLine/ThoughtLine.jsx",
+  "files": [
+   "ThoughtLine.css",
+   "ThoughtLine.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12",
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "threads",
+  "category": "backgrounds",
+  "name": "Threads",
+  "dir": "Threads",
+  "entry": "Threads/Threads.jsx",
+  "files": [
+   "Threads.css",
+   "Threads.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "tilted-card",
+  "category": "components",
+  "name": "Tilted Card",
+  "dir": "TiltedCard",
+  "entry": "TiltedCard/TiltedCard.jsx",
+  "files": [
+   "TiltedCard.css",
+   "TiltedCard.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "topography",
+  "category": "backgrounds",
+  "name": "Topography",
+  "dir": "Topography",
+  "entry": "Topography/Topography.jsx",
+  "files": [
+   "Topography.css",
+   "Topography.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "true-focus",
+  "category": "text-animations",
+  "name": "True Focus",
+  "dir": "TrueFocus",
+  "entry": "TrueFocus/TrueFocus.jsx",
+  "files": [
+   "TrueFocus.css",
+   "TrueFocus.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "variable-proximity",
+  "category": "text-animations",
+  "name": "Variable Proximity",
+  "dir": "VariableProximity",
+  "entry": "VariableProximity/VariableProximity.jsx",
+  "files": [
+   "VariableProximity.css",
+   "VariableProximity.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "voice-pill",
+  "category": "micro",
+  "name": "Voice Pill",
+  "dir": "VoicePill",
+  "entry": "VoicePill/VoicePill.jsx",
+  "files": [
+   "VoicePill.css",
+   "VoicePill.jsx"
+  ],
+  "deps": [
+   "@hugeicons/react@^1.1.10",
+   "@hugeicons/core-free-icons@^4.3.3"
+  ]
+ },
+ {
+  "slug": "wake-slider",
+  "category": "micro",
+  "name": "Wake Slider",
+  "dir": "WakeSlider",
+  "entry": "WakeSlider/WakeSlider.jsx",
+  "files": [
+   "WakeSlider.css",
+   "WakeSlider.jsx"
+  ],
+  "deps": [
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "warm-tooltip",
+  "category": "micro",
+  "name": "Warm Tooltip",
+  "dir": "WarmTooltip",
+  "entry": "WarmTooltip/WarmTooltip.jsx",
+  "files": [
+   "WarmTooltip.css",
+   "WarmTooltip.jsx"
+  ],
+  "deps": [
+   "react-dom@^19.0.0",
+   "motion@^12.23.12"
+  ]
+ },
+ {
+  "slug": "warp-text",
+  "category": "text-animations",
+  "name": "Warp Text",
+  "dir": "WarpText",
+  "entry": "WarpText/WarpText.jsx",
+  "files": [
+   "WarpText.css",
+   "WarpText.jsx"
+  ],
+  "deps": [
+   "ogl@^1.0.11"
+  ]
+ },
+ {
+  "slug": "waves",
+  "category": "backgrounds",
+  "name": "Waves",
+  "dir": "Waves",
+  "entry": "Waves/Waves.jsx",
+  "files": [
+   "Waves.css",
+   "Waves.jsx"
+  ],
+  "deps": []
+ },
+ {
+  "slug": "web-threads",
+  "category": "backgrounds",
+  "name": "Web Threads",
+  "dir": "WebThreads",
+  "entry": "WebThreads/WebThreads.jsx",
+  "files": [
+   "WebThreads.css",
+   "WebThreads.jsx"
+  ],
+  "deps": []
+ }
+]

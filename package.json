@@ -1,0 +1,30 @@
+{
+  "name": "pixel-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check": "node check.mjs",
+    "sync": "node scripts/sync-components.mjs && node scripts/sync-props.mjs && node scripts/make-rb-map.mjs"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@use-gesture/react": "^10.3.1",
+    "gsap": "^3.15.1",
+    "matter-js": "^0.20.0",
+    "motion": "^12.43.0",
+    "next": "^16.5.1",
+    "ogl": "^1.0.11",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.180.0",
+    "vgpu": "^0.3.1"
+  }
+}
