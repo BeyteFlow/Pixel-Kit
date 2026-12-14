@@ -28,7 +28,7 @@ The page is the component. Every component page mounts the actual registry sourc
 - Four flavours of every component: JavaScript or TypeScript, plain CSS or Tailwind. Names encode it (`<Name>-JS-CSS`, `-JS-TW`, `-TS-CSS`, `-TS-TW`).
 - Category routes: `/text-animations`, `/animations`, `/components`, `/micro`, `/backgrounds`, plus `/<category>/<slug>` detail pages with live stage, controls strip, install command, code tabs, related and prev/next.
 - Local workflow: `npm run dev`, `npm run build`, `npm run check` (catalogue integrity), `npm run sync` (pull registry sources, demo props, import map).
-- Docs, Tools, Pro and Sponsors entries currently link out to the live reactbits.dev site.
+- Docs and Pro entries point at the Pixel Kit GitHub repo; each component page links to the upstream reactbits.dev demo.
 
 ## Capabilities and Constraints
 
@@ -36,13 +36,13 @@ The page is the component. Every component page mounts the actual registry sourc
 - Component sources live in `components/rb/<Name>/`; `components/rb-props.json` holds scraped demo defaults; `components/rb-map.js` is the generated slug to dynamic-import map.
 - Known limits, deliberately accepted: 45 of 221 demos publish no `DEFAULT_PROPS`, so they render with built-in defaults and no controls strip; the two WebGPU components render only where `navigator.gpu` exists and fall back to a styled preview; seven demos resolve control state into props through a small `FIX` map.
 - Next.js 16 App Router, React 19, no TypeScript in app code; components ship in both flavours regardless.
-- Undecided: the future product's own name, brand, voice, pricing and catalogue. Nothing has been chosen.
+- Chosen: the product is Pixel Kit. Pricing, catalogue expansion and audio/video tools stay out of scope until asked for.
 
 ## Brand Commitments
 
-Binding for now: copy, catalogue, category names, flavour terminology and page structure stay true to reactbits.dev while the build is a recreation.
+Binding: catalogue, category names, flavour terminology and page structure stay true to reactbits.dev. The name, mark and palette are Pixel Kit's own: lime `#c7f24b` accent on neutral graphite, 2×2 pixel-grid mark.
 
-Inherited, not owned: the "React Bits" name, the wordmark and mark, the testimonial tweets, and the Pro pricing claims ($79/year, $129 lifetime, `pro.reactbits.dev`). These belong to the original site. They must not be presented as this product's own evidence or brand once it stops being a recreation. Replacing them is an open decision, not a licence to invent replacements.
+Inherited and now handled: the "React Bits" name, wordmark and tweets are replaced; the Pro pricing claims ($79/year, $129 lifetime, `pro.reactbits.dev`) are gone, with Pro reframed as upstream. Component source remains MIT React Bits and is credited in the footer and README. Nothing inherited presents itself as this product's own evidence.
 
 Voice: direct, developer-to-developer, specific about mechanism, no marketing abstraction. Refinement of craft may change layout, type and motion; it does not rewrite claims.
 
@@ -50,7 +50,7 @@ Voice: direct, developer-to-developer, specific about mechanism, no marketing ab
 
 Real: the 221 registry component sources, their demo default props, `public/assets/3d/sneaker.glb`, and the integrity check. The build's visual work is measured against the live reactbits.dev geometry, documented in `.reanimate/hero/spec.md`.
 
-Absent and must not be fabricated: any testimonial, customer, benchmark, download count, pricing or press that would be this product's own. The tweets in `app/page.jsx` are other people's real posts about reactbits.dev, not proof of this build.
+Absent and must not be fabricated: any testimonial, customer, benchmark, download count, pricing or press that would be this product's own. The tweets in `app/page.jsx` are other people's real posts about reactbits.dev with the name swapped; they are not proof of this build.
 
 ## Product Principles
 
