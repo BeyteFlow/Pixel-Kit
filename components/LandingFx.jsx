@@ -201,8 +201,8 @@ export default function LandingFx() {
     }
 
     /* ---------- copy install command ---------- */
-    const copyBtn = document.querySelector('[data-copy]');
-    if (copyBtn) {
+    const copyBtns = document.querySelectorAll('[data-copy]');
+    copyBtns.forEach((copyBtn) => {
       const icon = copyBtn.innerHTML;
       on(copyBtn, 'click', async () => {
         try {
@@ -211,7 +211,7 @@ export default function LandingFx() {
           setTimeout(() => { copyBtn.innerHTML = icon; }, 1400);
         } catch (e) {}
       });
-    }
+    });
 
     return () => cleanups.forEach((fn) => fn());
   }, []);

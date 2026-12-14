@@ -1,4 +1,4 @@
-# Product
+﻿# Product
 
 <!-- impeccable:product-schema 1 -->
 
@@ -36,7 +36,7 @@ The page is the component. Every component page mounts the actual registry sourc
 - Component sources live in `components/rb/<Name>/`; `components/rb-props.json` holds scraped demo defaults; `components/rb-map.js` is the generated slug to dynamic-import map.
 - Known limits, deliberately accepted: 45 of 221 demos publish no `DEFAULT_PROPS`, so they render with built-in defaults and no controls strip; the two WebGPU components render only where `navigator.gpu` exists and fall back to a styled preview; seven demos resolve control state into props through a small `FIX` map.
 - Next.js 16 App Router, React 19, no TypeScript in app code; components ship in both flavours regardless.
-- Chosen: the product is Pixel Kit. Pricing, catalogue expansion and audio/video tools stay out of scope until asked for.
+- Chosen: the product is Pixel Kit, with a Free / Pro ($79 per year) / Lifetime ($129) tier layout on the landing page. Pro is the upstream React Bits Pro collection and checkout completes on reactbits.dev; the 221 components here stay free and MIT.
 
 ## Brand Commitments
 

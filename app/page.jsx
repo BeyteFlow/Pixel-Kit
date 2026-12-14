@@ -4,6 +4,9 @@ import Gift from '@/components/Gift';
 import HeroWaves from '@/components/HeroWaves';
 import LandingFx from '@/components/LandingFx';
 
+const REPO = 'https://github.com/BeyteFlow/Pixel-Kit';
+const UPSTREAM_PRO = 'https://pro.reactbits.dev/';
+
 const Arrow = ({ className = 'arrow' }) => (
   <svg className={className} viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" /></svg>
 );
@@ -82,13 +85,37 @@ const TWEETS_3 = [
   ['Really impressed by Pixel Kit. Check it out. The Splash Cursor effect is amazing.', 'M', '@makwanadeepam', 'av-9'],
 ];
 
+const PLAN_FREE = [
+  'All 221 components',
+  'Five categories, four flavours',
+  'Live demos and prop controls',
+  'CLI source install',
+  'MIT licence, commercial use',
+];
+
+const PLAN_PRO = [
+  'Everything in Free',
+  '+255 animated components',
+  '400 page sections',
+  '300 app UI blocks',
+  '18 full Next.js templates',
+  '35 agent skills',
+  'New drops for a year',
+];
+
+const PLAN_LIFE = [
+  'Everything in Pro',
+  'One payment, no renewal',
+  'Every future drop included',
+  'Priority help in Discord',
+];
+
 const FAQS = [
-  ['What is included in the free library?', 'All 221 components and backgrounds on this site, across five categories: Text Animations, Animations, Components, Micro and Backgrounds. The creative tools are free too. You can use all of it in personal and commercial projects, and it stays free.'],
-  ['Is there a paid version?', 'Only upstream. React Bits Pro adds 255 more components, page sections, app UI blocks, templates and agent skills. The 221 components on this site are the free set, and they stay free.'],
+  ['What is included in the free library?', 'All 221 components and backgrounds on this site, across five categories: Text Animations, Animations, Components, Micro and Backgrounds. You can use all of it in personal and commercial projects, and it stays free.'],
+  ['What does Pro add?', 'Pro is the paid collection: 255 more animated components, 400 page sections, 300 app UI blocks, 18 full Next.js templates and 35 agent skills. It is delivered by the upstream React Bits Pro project, so checkout completes there. The 221 components on this site stay free either way.'],
   ['What are the four flavours?', 'Every component comes in JavaScript or TypeScript, styled with plain CSS or Tailwind. Pick yours in the Preferences menu in the header and every code tab and install command follows it. With the CLI, the ending of the name picks the flavour: JS-CSS, JS-TW, TS-CSS or TS-TW.'],
   ['Is Pixel Kit only for React?', 'The components on this site are built for React, so they work in Next.js, Vite, Astro or Remix. Working in another framework? There are official ports for Vue, Svelte and Solid: Vue Bits, Svelte Bits and Solid Bits.'],
-  ['What are the tools for?', 'Background Studio, Center Stage, Shape Magic, Texture Lab and Sound Lab are free apps that run in your browser. Tune an animated background, turn a screenshot into a product shot, design a logo mark with 3D materials, restyle photos and videos or shape interface sounds, then export code, images, video or audio.'],
-  ['Can I use Pixel Kit in commercial projects?', 'Yes. The library is MIT licensed. Copy a component, tune it, ship it in commercial work, and keep the source in your own repo.'],
+  ['Can I use Pixel Kit in commercial projects?', 'Yes. The free library is MIT licensed. Copy a component, tune it, ship it in commercial work, and keep the source in your own repo.'],
   ['Do I need to install a package?', 'No. Components are copied into your project with the shadcn CLI, so there is no wrapper library and no runtime dependency to keep up to date.'],
   ['Does it work with AI coding tools?', 'Yes. Every docs page includes a ready-to-use prompt, so Cursor, Copilot, v0 and Claude Code can generate and tune components for you.'],
 ];
@@ -109,6 +136,20 @@ const Tweet = ({ tweet }) => {
   );
 };
 
+const SectionHead = ({ index, eyebrow, title, sub, action, inline }) => (
+  <div className={`sh${inline ? ' sh-inline' : ''}`}>
+    <span className="sh-rule" aria-hidden="true" />
+    <div className="sh-top">
+      <span className="sh-index">{index}</span>
+      <span className="sh-eyebrow">{eyebrow}</span>
+      <span className="sh-spacer" />
+      {action ? <span className="sh-action">{action}</span> : null}
+    </div>
+    <h2 className="sh-title reveal">{title}</h2>
+    {sub ? <p className="sh-sub reveal">{sub}</p> : null}
+  </div>
+);
+
 export default function Home() {
   return (
     <main id="top">
@@ -116,57 +157,106 @@ export default function Home() {
       <section className="hero">
         <div className="hero-dots" aria-hidden="true" />
         <div className="container">
-          <a className="badge" href="https://github.com/BeyteFlow/Pixel-Kit#readme">
-            <span className="badge-new">New</span>
-            Pixel Kit 2.0
-            <Arrow />
-            <span className="badge-words" aria-hidden="true">Holo Mosaic · Center Stage · Sound Lab · 34 Micro components</span>
-          </a>
-
-          <h1>Animated React components for <br />websites people remember.</h1>
-
-          <div className="hero-row">
-            <div className="hero-actions">
-              <Link className="btn" href="/components">Browse components <Arrow /></Link>
-              <a className="btn btn-ghost" href="https://github.com/BeyteFlow/Pixel-Kit">
-                <GitHubMark />
-                Star on GitHub
-              </a>
-            </div>
-            <p className="hero-lede">221 animated components and backgrounds for React. <br />Tune them yourself, or hand them to your agent.</p>
+          <div className="hud">
+            <span className="hud-live"><i aria-hidden="true" />Live stage</span>
+            <span className="hud-sep" aria-hidden="true">/</span>
+            <span>221 components</span>
+            <span className="hud-sep" aria-hidden="true">/</span>
+            <span>05 categories</span>
+            <span className="hud-sep" aria-hidden="true">/</span>
+            <span>MIT source</span>
+            <span className="hud-right">Pixel Kit · engine 2.0</span>
           </div>
 
-          <div className="hero-stage">
-            <HeroWaves />
-            <Code code={HERO_CODE} className="hero-code" />
-
-            <div className="hero-terminal">
-              <div className="win-tabs">
-                <span className="win-tab">Terminal</span>
-                <button className="copy-mini" type="button" data-copy="npx shadcn@latest add @pixel-kit/GradientWaves-TS-TW" aria-label="Copy install command">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M15 6.5A2.5 2.5 0 0 0 12.5 4H6.5A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15" /></svg>
-                </button>
-              </div>
-              <p className="term-line"><i>$</i> <span className="term-cmd" data-cmd="npx shadcn@latest add @pixel-kit/GradientWaves-TS-TW" /><span className="caret" /></p>
+          <div className="hero-head">
+            <div className="hero-title-wrap">
+              <p className="hero-kicker">React · Next.js · Vite</p>
+              <h1 className="hero-title">
+                <span className="hl"><i>Animated components</i></span>
+                <span className="hl"><i>for websites</i></span>
+                <span className="hl"><i>people <em>remember.</em></i></span>
+              </h1>
             </div>
 
-            <div className="hero-presets">
-              <p className="presets-title">Presets</p>
-              <div className="presets" role="radiogroup" aria-label="Presets">
-                {[['ocean', 'Ocean', 'amplitude 1.8 · swell 25'], ['dune', 'Dune', 'amplitude 3.2 · swell 40'], ['dusk', 'Dusk', 'amplitude 2.5 · swell 35'], ['silk', 'Silk', 'amplitude 2.2 · swell 30'], ['aurora', 'Aurora', 'amplitude 2.6 · swell 38']].map(([value, name, meta]) => (
-                  <label className="preset" key={value}>
-                    <input type="radio" name="preset" value={value} defaultChecked={value === 'dusk'} />
-                    <span className={`swatch sw-${value}`}><i /><i /><i /></span>
-                    <span className="preset-name">{name}</span>
-                    <span className="preset-meta">{meta}</span>
-                  </label>
-                ))}
+            <div className="hero-side">
+              <p className="hero-lede">
+                221 animated components and backgrounds you copy straight into your project.
+                Tune every one of them in the browser, or hand the source to your agent.
+              </p>
+              <div className="hero-actions">
+                <Link className="btn" href="/components">Browse components <Arrow /></Link>
+                <a className="btn btn-ghost" href={REPO}>
+                  <GitHubMark />
+                  Star on GitHub
+                </a>
               </div>
-              <a className="presets-link" href="/backgrounds">
-                Tune these in the library <Arrow />
-              </a>
+              <dl className="hero-spec">
+                <div><dt>Flavours</dt><dd>JS · TS · CSS · Tailwind</dd></div>
+                <div><dt>Install</dt><dd>npx shadcn add</dd></div>
+                <div><dt>Dependencies</dt><dd>none</dd></div>
+              </dl>
             </div>
-            <Gift />
+          </div>
+
+          <div className="stage-wrap reveal">
+            <div className="stage-bar">
+              <span className="stage-file"><i aria-hidden="true" />stage / gradient-waves</span>
+              <span className="stage-tag">WebGL</span>
+              <span className="stage-tag">60 fps</span>
+              <span className="stage-hint">Pick a preset inside ↓</span>
+            </div>
+
+            <div className="hero-stage">
+              <HeroWaves />
+              <Code code={HERO_CODE} className="hero-code" />
+
+              <div className="hero-terminal">
+                <div className="win-tabs">
+                  <span className="win-tab">Terminal</span>
+                  <button className="copy-mini" type="button" data-copy="npx shadcn@latest add @pixel-kit/GradientWaves-TS-TW" aria-label="Copy install command">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M15 6.5A2.5 2.5 0 0 0 12.5 4H6.5A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15" /></svg>
+                  </button>
+                </div>
+                <p className="term-line"><i>$</i> <span className="term-cmd" data-cmd="npx shadcn@latest add @pixel-kit/GradientWaves-TS-TW" /><span className="caret" /></p>
+              </div>
+
+              <div className="hero-presets">
+                <p className="presets-title">Presets</p>
+                <div className="presets" role="radiogroup" aria-label="Presets">
+                  {[['ocean', 'Ocean', 'amplitude 1.8 · swell 25'], ['dune', 'Dune', 'amplitude 3.2 · swell 40'], ['dusk', 'Dusk', 'amplitude 2.5 · swell 35'], ['silk', 'Silk', 'amplitude 2.2 · swell 30'], ['aurora', 'Aurora', 'amplitude 2.6 · swell 38']].map(([value, name, meta]) => (
+                    <label className="preset" key={value}>
+                      <input type="radio" name="preset" value={value} defaultChecked={value === 'dusk'} />
+                      <span className={`swatch sw-${value}`}><i /><i /><i /></span>
+                      <span className="preset-name">{name}</span>
+                      <span className="preset-meta">{meta}</span>
+                    </label>
+                  ))}
+                </div>
+                <a className="presets-link" href="/backgrounds">
+                  Tune these in the library <Arrow />
+                </a>
+              </div>
+              <Gift />
+            </div>
+
+            <div className="stage-foot">
+              <span className="sf-name">Gradient Waves</span>
+              <span className="sf-meta">Backgrounds · shader</span>
+              <Link className="sf-link" href="/backgrounds/gradient-waves">Open component <CornerArrow /></Link>
+            </div>
+
+            <span className="tick tick-tl" aria-hidden="true" />
+            <span className="tick tick-tr" aria-hidden="true" />
+            <span className="tick tick-bl" aria-hidden="true" />
+            <span className="tick tick-br" aria-hidden="true" />
+          </div>
+
+          <div className="rail" aria-hidden="true">
+            <div className="rail-track">
+              {[...CHIPS_A, ...CHIPS_B, ...CHIPS_A, ...CHIPS_B].map((name, i) => (
+                <span key={`${name}-${i}`}>{name}</span>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -174,7 +264,12 @@ export default function Home() {
       {/* ============ WHAT'S INSIDE ============ */}
       <section className="section" id="components">
         <div className="container">
-          <h2 className="reveal">What&apos;s inside</h2>
+          <SectionHead
+            index="01"
+            eyebrow="The library"
+            title="Everything a page needs, already animated."
+            sub="Backgrounds, text effects, cursor play and UI micro-interactions. Six things you would otherwise build from scratch, twice."
+          />
 
           <div className="feature-grid">
             <article className="card feature reveal">
@@ -264,7 +359,13 @@ export default function Home() {
       {/* ============ SEE THEM IN ACTION ============ */}
       <section className="section">
         <div className="container">
-          <h2 className="reveal">See them in action</h2>
+          <SectionHead
+            index="02"
+            eyebrow="Live demos"
+            title="Every demo is the real component."
+            sub="No screenshots. The same source the CLI installs, mounted and driven by its own props."
+            action={<Link className="sh-link" href="/components">All 221 <Arrow /></Link>}
+          />
 
           <div className="demo-grid">
             {DEMOS.map((demo) => (
@@ -317,9 +418,13 @@ export default function Home() {
       {/* ============ CLI ============ */}
       <section className="section">
         <div className="container">
-          <h2 className="reveal">One command, and the code is yours.</h2>
-          <p className="section-sub reveal">The CLI copies the component&apos;s source into your Vite, Next.js, Astro or Remix project.<br />No wrapper library, no runtime dependency, nothing to lock you in.</p>
-          <a className="btn btn-ghost cli-btn reveal" href="https://github.com/BeyteFlow/Pixel-Kit#readme">Installation guide <Arrow /></a>
+          <SectionHead
+            index="03"
+            eyebrow="Install"
+            title="One command, and the code is yours."
+            sub="The CLI copies the component's source into your Vite, Next.js, Astro or Remix project. No wrapper library, no runtime dependency, nothing to lock you in."
+            action={<a className="sh-link" href={`${REPO}#readme`}>Installation guide <Arrow /></a>}
+          />
 
           <div className="cli-stage">
             <div className="terminal reveal">
@@ -341,12 +446,67 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ============ PRO ============ */}
-      <section className="section">
+      {/* ============ PRO TIERS ============ */}
+      <section className="section pro-section" id="pro">
         <div className="container">
-          <h2 className="reveal">Beyond the free library.</h2>
-          <p className="section-sub reveal">The upstream project goes further: page sections, app UI blocks, full Next.js templates and agent skills, all as source you own.</p>
-          <a className="btn pro-cta reveal" href="https://github.com/BeyteFlow/Pixel-Kit">Follow Pixel Kit on GitHub <Arrow /></a>
+          <SectionHead
+            index="04"
+            eyebrow="Pricing"
+            title="Free forever. Pro when you need the rest."
+            sub="The 221 components on this site are the free set and stay MIT. Pro is a bigger library, sold by the upstream project."
+          />
+
+          <div className="plans">
+            <article className="plan reveal">
+              <div className="plan-head">
+                <span className="plan-tag">Free</span>
+                <span className="plan-state">Included</span>
+              </div>
+              <p className="plan-price">$0<small>forever</small></p>
+              <p className="plan-note">The whole library on this site.</p>
+              <ul>
+                {PLAN_FREE.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+              <Link className="btn plan-btn" href="/components">Browse the library <Arrow /></Link>
+            </article>
+
+            <article className="plan plan-pro reveal">
+              <div className="plan-head">
+                <span className="plan-tag">Pro</span>
+                <span className="plan-state plan-pop">Most popular</span>
+              </div>
+              <p className="plan-price">$79<small>/ year</small></p>
+              <p className="plan-note">Or $129 once. Cancel any time.</p>
+              <ul>
+                {PLAN_PRO.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+              <a className="btn plan-btn plan-btn-pro" href={UPSTREAM_PRO}>Go Pro <Arrow /></a>
+            </article>
+
+            <article className="plan reveal">
+              <div className="plan-head">
+                <span className="plan-tag">Lifetime</span>
+                <span className="plan-state">One payment</span>
+              </div>
+              <p className="plan-price">$129<small>once</small></p>
+              <p className="plan-note">Pay once, keep every future drop.</p>
+              <ul>
+                {PLAN_LIFE.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+              <a className="btn plan-btn" href={UPSTREAM_PRO}>Buy lifetime <Arrow /></a>
+            </article>
+          </div>
+
+          <p className="plan-fine reveal">
+            Pro is delivered by the upstream React Bits Pro project, so checkout completes on reactbits.dev.
+            Nothing on this page is behind a paywall.
+          </p>
+
+          <div className="pro-head">
+            <span className="pro-label">Inside Pro</span>
+            <span className="pro-rule" aria-hidden="true" />
+            <a className="sh-link" href={UPSTREAM_PRO}>See the full Pro catalogue <CornerArrow /></a>
+          </div>
 
           <div className="pro-grid">
             <article className="card pro-card reveal">
@@ -405,7 +565,12 @@ export default function Home() {
       {/* ============ TOOLS ============ */}
       <section className="section">
         <div className="container">
-          <h2 className="reveal">Five free tools, in your browser.</h2>
+          <SectionHead
+            index="05"
+            eyebrow="Tools"
+            title="Five free tools, in your browser."
+            sub="Tune a background, shoot a product shot, build a mark, restyle footage, shape an interface sound. Export code, images, video or audio."
+          />
 
           <div className="tools-grid">
             <article className="card tool-card tool-wide reveal">
@@ -456,11 +621,12 @@ export default function Home() {
       {/* ============ SPONSORS ============ */}
       <section className="section">
         <div className="container">
-          <div className="sec-head">
-            <h2 className="reveal">Sponsors</h2>
-            <a className="btn btn-ghost reveal" href="https://github.com/BeyteFlow/Pixel-Kit">Contribute on GitHub <Arrow /></a>
-          </div>
-          <p className="section-sub reveal">Pixel Kit stays free thanks to these teams.</p>
+          <SectionHead
+            index="06"
+            eyebrow="Sponsors"
+            title="Kept free by these teams."
+            action={<a className="sh-link" href={REPO}>Contribute on GitHub <Arrow /></a>}
+          />
 
           <div className="sponsor-grid">
             <a className="card sponsor diamond reveal" href="https://shadcnblocks.com/">
@@ -504,7 +670,8 @@ export default function Home() {
       {/* ============ TESTIMONIALS ============ */}
       <section className="section test-section">
         <div className="container">
-          <h2 className="reveal">Loved by developers</h2>
+          <SectionHead index="07" eyebrow="Word of mouth" title="Loved by developers." inline />
+
           <div className="test-cols">
             {[
               { tweets: TWEETS, dur: '52s', slow: false },
@@ -524,8 +691,12 @@ export default function Home() {
       {/* ============ FAQ ============ */}
       <section className="section">
         <div className="container">
-          <h2 className="reveal">Questions, answered</h2>
-          <p className="section-sub reveal">What&apos;s included, how it installs and what it costs.</p>
+          <SectionHead
+            index="08"
+            eyebrow="FAQ"
+            title="Questions, answered."
+            sub="What's included, how it installs and what costs money."
+          />
 
           <div className="faq reveal">
             {FAQS.map(([q, a]) => (
@@ -540,11 +711,12 @@ export default function Home() {
       <footer className="footer">
         <div className="container">
           <div className="cta reveal">
+            <span className="cta-kicker">09 / Start</span>
             <h2>Build something people remember.</h2>
             <p>221 components, all of them free and all of them source.<br />Copy one into your project and make it yours.</p>
             <div className="cta-actions">
               <Link className="btn" href="/components">Browse components <Arrow /></Link>
-              <a className="btn cta-ghost" href="https://github.com/BeyteFlow/Pixel-Kit">Star on GitHub</a>
+              <a className="btn cta-ghost" href={REPO}>Star on GitHub</a>
             </div>
           </div>
 
@@ -573,9 +745,9 @@ export default function Home() {
               </div>
               <div>
                 <h3>Project</h3>
-                <a href="https://github.com/BeyteFlow/Pixel-Kit#readme">Docs</a>
-                <a href="https://github.com/BeyteFlow/Pixel-Kit">GitHub</a>
-                <a href="https://github.com/BeyteFlow/Pixel-Kit">Contribute</a>
+                <a href={`${REPO}#readme`}>Docs</a>
+                <a href={REPO}>GitHub</a>
+                <a href={REPO}>Contribute</a>
                 <a href="https://github.com/DavidHDev/react-bits">Upstream React Bits</a>
               </div>
               <div>

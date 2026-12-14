@@ -1,0 +1,60 @@
+{
+  "schema": "awwwards-shortlist-decision-v1",
+  "briefSha256": "03a39c1a06f17e849a772b768555f218cffb9566a7f9fd2741a0ea5a88075a71",
+  "viewport": "desktop",
+  "criteria": [
+    {
+      "id": "component-library",
+      "label": "Component library or dev tool product",
+      "kind": "must",
+      "covered": false
+    },
+    {
+      "id": "dark-technical",
+      "label": "Dark, technical interface",
+      "kind": "must",
+      "covered": false
+    },
+    {
+      "id": "kinetic-type",
+      "label": "Kinetic or editorial typography",
+      "kind": "nice",
+      "covered": true
+    },
+    {
+      "id": "motion-story",
+      "label": "Scroll-driven motion",
+      "kind": "nice",
+      "covered": true
+    }
+  ],
+  "candidates": [
+    {
+      "siteSlug": "lorenzi",
+      "title": "Lorenzi",
+      "decision": null,
+      "borrow": "",
+      "avoid": "",
+      "reviewer": "",
+      "reviewedAt": null
+    },
+    {
+      "siteSlug": "andrey-solin-portfolio",
+      "title": "Andrey Solin - Portfolio",
+      "decision": null,
+      "borrow": "",
+      "avoid": "",
+      "reviewer": "",
+      "reviewedAt": null
+    },
+    {
+      "siteSlug": "m-mode",
+      "title": "M-MODE",
+      "decision": null,
+      "borrow": "",
+      "avoid": "",
+      "reviewer": "",
+      "reviewedAt": null
+    }
+  ]
+}
