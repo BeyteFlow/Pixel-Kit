@@ -24,18 +24,10 @@ const PixelMark = () => (
 export default function Nav() {
   const pathname = usePathname();
   const [light, setLight] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     setLight(document.documentElement.dataset.theme === 'light');
-  }, []);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 10);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
   useEffect(() => { setMenuOpen(false); }, [pathname]);
@@ -63,14 +55,13 @@ export default function Nav() {
 
   return (
     <header className="nav-wrap">
-      <nav className={`nav${scrolled ? ' scrolled' : ''}`} aria-label="Main">
+      <nav className="nav" aria-label="Main">
         <Link className="brand" href="/">
           <PixelMark />
           <span>Pixel Kit</span>
         </Link>
-        <span className="nav-sep" aria-hidden="true">/</span>
         <ul className="nav-links">
-          {LINKS.slice(1).map((link) => (
+          {LINKS.map((link) => (
             <li key={link.label}>
               {isInternal(link.href) ? (
                 <Link href={link.href}>{link.label}{link.tag ? <span className="tag">{link.tag}</span> : null}</Link>

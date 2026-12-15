@@ -51,7 +51,7 @@ class Boundary extends Component {
 }
 
 /** Renders the real registry component for a slug, client-only, with the preview as fallback. */
-export default function RbLive({ slug, fallback = null, bleed = false }) {
+export default function RbLive({ slug, fallback = null, bleed = false, bare = false }) {
   const [Comp, setComp] = useState(null);
   const [failed, setFailed] = useState(false);
   const [height, setHeight] = useState(0);
@@ -134,13 +134,13 @@ export default function RbLive({ slug, fallback = null, bleed = false }) {
 
   return (
     <div className="rb-host">
-      <div className={bleed ? 'rb-live rb-live-bleed' : 'rb-live'} ref={wrap} style={height ? { height } : undefined}>
+      <div className={bleed ? 'rb-live rb-live-bleed' : 'rb-live'} ref={wrap} style={!bare && height ? { height } : undefined}>
         <Boundary fallback={fallback}>
           <Comp key={rev} {...props}>{children}</Comp>
         </Boundary>
       </div>
 
-      {controls.length > 0 && (
+      {!bare && controls.length > 0 && (
         <div className="rb-controls">
           <div className="rb-controls-head">
             <span>Controls</span>

@@ -1,10 +1,10 @@
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Archivo, IBM_Plex_Mono } from 'next/font/google';
 import Script from 'next/script';
 import Nav from '@/components/Nav';
 import './globals.css';
 
-const geist = Geist({ subsets: ['latin'], variable: '--font-geist-sans', display: 'swap' });
-const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono', display: 'swap' });
+const archivo = Archivo({ subsets: ['latin'], variable: '--font-archivo', display: 'swap' });
+const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-plex-mono', display: 'swap' });
 
 export const metadata = {
   metadataBase: new URL('https://github.com/BeyteFlow/Pixel-Kit'),
@@ -25,7 +25,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${geist.variable} ${geistMono.variable}`}>
+    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${archivo.variable} ${plexMono.variable}`}>
       <body>
         <Script id="theme-boot" strategy="beforeInteractive">
           {`try{if(localStorage.getItem('pk-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}`}

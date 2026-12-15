@@ -1,14 +1,14 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useRef, useState } from 'react';
 import GradientWaves from './rb/GradientWaves/GradientWaves';
 
-// Same look as the live hero (src/demo/Backgrounds/presets/GradientWaves.js),
-// with the stage tilt the hero adds on top.
+// The real GradientWaves component, framed as the hero plate. One preset per
+// idle cycle so the plate keeps moving without asking for input.
 const LOOK = {
-  horizonColor: '#5227FF',
-  waveColor: '#FF9FFC',
-  crestColor: '#FFFFFF',
+  horizonColor: '#2a0f06',
+  waveColor: '#ff4d1f',
+  crestColor: '#ffe9df',
   lightMode: false,
   speed: 0.4,
   amplitude: 2.5,
@@ -30,21 +30,10 @@ const LOOK = {
 
 const PRESETS = {
   dusk: {},
-  ocean: {
-    horizonColor: '#1e3a8a',
-    waveColor: '#38bdf8',
-    crestColor: '#e0f2fe',
-    speed: 0.5,
-    amplitude: 1.8,
-    waveScale: 0.9,
-    swell: 25,
-    turbulence: 28,
-    lightAngle: 150,
-  },
   dune: {
-    horizonColor: '#7c2d12',
-    waveColor: '#fb923c',
-    crestColor: '#fef3c7',
+    horizonColor: '#2b1a05',
+    waveColor: '#f0a13a',
+    crestColor: '#fff3da',
     speed: 0.2,
     amplitude: 3.2,
     waveScale: 0.45,
@@ -54,8 +43,8 @@ const PRESETS = {
     lightAngle: 60,
   },
   silk: {
-    horizonColor: '#27272a',
-    waveColor: '#a1a1aa',
+    horizonColor: '#242322',
+    waveColor: '#c9c4b8',
     crestColor: '#ffffff',
     speed: 0.25,
     amplitude: 2.2,
@@ -64,38 +53,21 @@ const PRESETS = {
     turbulence: 16,
     lightAngle: 130,
   },
-  aurora: {
-    horizonColor: '#064e3b',
-    waveColor: '#34d399',
-    crestColor: '#d1fae5',
-    speed: 0.35,
-    amplitude: 2.6,
-    waveScale: 0.7,
-    swell: 38,
-    turbulence: 24,
-    fogDepth: 12,
-    lightAngle: 170,
-  },
 };
 
 const LIGHT = {
-  dusk: { lightMode: true, horizonColor: '#8b5cf6', waveColor: '#e879f9', crestColor: '#f5d0fe' },
-  ocean: { lightMode: true, horizonColor: '#2563eb', waveColor: '#38bdf8', crestColor: '#e0f2fe' },
-  dune: { lightMode: true, horizonColor: '#c2410c', waveColor: '#fb923c', crestColor: '#ffedd5' },
-  silk: { lightMode: true, horizonColor: '#3f3f46', waveColor: '#a1a1aa', crestColor: '#f4f4f5' },
-  aurora: { lightMode: true, horizonColor: '#047857', waveColor: '#34d399', crestColor: '#d1fae5' },
+  dusk: { lightMode: true, horizonColor: '#c2410c', waveColor: '#ff8a5c', crestColor: '#ffe3d6' },
+  dune: { lightMode: true, horizonColor: '#92400e', waveColor: '#fbbf24', crestColor: '#fff7e0' },
+  silk: { lightMode: true, horizonColor: '#44403c', waveColor: '#a8a29e', crestColor: '#f5f5f4' },
 };
 
-const ORDER = ['ocean', 'dune', 'dusk', 'silk', 'aurora'];
-const CYCLE_MS = 6000;
+const ORDER = ['dusk', 'dune'];
+const CYCLE_MS = 6500;
 const SWAP_MS = 900;
-const STAGE = { tilt: 40 };
 
-const isLight = () => document.documentElement.getAttribute('data-theme') === 'light';
-const look = (preset, light) => ({ ...LOOK, ...PRESETS[preset], ...(light ? LIGHT[preset] : null), ...STAGE });
+const look = (preset, light) => ({ ...LOOK, ...PRESETS[preset], ...(light ? LIGHT[preset] : null) });
 const mix = (a, b, t) => a + (b - a) * t;
 
-/** The hero stage art: the real GradientWaves component, presets wired to the pills. */
 export default function HeroWaves() {
   const wrap = useRef(null);
   const [values, setValues] = useState(() => look('dusk', false));
@@ -109,13 +81,11 @@ export default function HeroWaves() {
   useEffect(() => {
     const node = wrap.current;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const inputs = () => Array.from(document.querySelectorAll('input[name="preset"]'));
     let alive = true;
 
     const choose = (value, instant) => {
       presetRef.current = value;
-      const light = isLight();
-      const target = look(value, light);
+      const target = look(value, document.documentElement.dataset.theme === 'light');
       stopRef.current?.();
       if (instant || reduced) {
         setValues(target);
@@ -137,19 +107,13 @@ export default function HeroWaves() {
       stopRef.current = () => cancelAnimationFrame(raf);
     };
 
-    // pills in the stage markup drive the art
-    const checked = inputs().find((input) => input.checked);
-    if (checked) choose(checked.value, true);
-    const onChange = (event) => choose(event.target.value);
-    inputs().forEach((input) => input.addEventListener('change', onChange));
-
-    // light/dark gets its own palette on the live site
+    // light and dark get their own palette
     const themeWatch = new MutationObserver(() => {
       if (alive) choose(presetRef.current, true);
     });
     themeWatch.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
-    // keep the shader running only while the stage is on screen
+    // keep the shader running only while the plate is on screen
     let onScreen = true;
     const io = new IntersectionObserver((entries) => {
       onScreen = entries.some((entry) => entry.isIntersecting);
@@ -157,7 +121,6 @@ export default function HeroWaves() {
     });
     if (node) io.observe(node);
 
-    // the live hero cycles presets while idle
     let timer = 0;
     const cycle = () => {
       clearTimeout(timer);
@@ -167,10 +130,7 @@ export default function HeroWaves() {
           cycle();
           return;
         }
-        const next = ORDER[(ORDER.indexOf(presetRef.current) + 1) % ORDER.length];
-        choose(next);
-        const input = inputs().find((el) => el.value === next);
-        if (input) input.checked = true;
+        choose(ORDER[(ORDER.indexOf(presetRef.current) + 1) % ORDER.length]);
         cycle();
       }, CYCLE_MS);
     };
@@ -182,7 +142,6 @@ export default function HeroWaves() {
       stopRef.current?.();
       io.disconnect();
       themeWatch.disconnect();
-      inputs().forEach((input) => input.removeEventListener('change', onChange));
     };
   }, []);
 

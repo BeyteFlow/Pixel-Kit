@@ -2,7 +2,7 @@
 
 Pixel Kit is a working recreation of [reactbits.dev](https://www.reactbits.dev/) in Next.js, rebranded to Pixel Kit: the landing page plus a browsable library of all 221 free components, rendered live.
 
-Component source is the open source React Bits registry (MIT); Pixel Kit repackages it with its own name, mark, lime accent and dark graphite palette.
+Component source is the open source React Bits registry (MIT); Pixel Kit repackages it with its own name, mark, vermilion accent and ink-and-paper palette.
 
 ## Run
 

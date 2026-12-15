@@ -24,7 +24,7 @@ The page is the component. Every component page mounts the actual registry sourc
 
 ## Operating Context
 
-- Dark theme by default, light theme available and persisted (`localStorage` key `rb-theme`).
+- Dark theme by default, light theme available and persisted (`localStorage` key `pk-theme`).
 - Four flavours of every component: JavaScript or TypeScript, plain CSS or Tailwind. Names encode it (`<Name>-JS-CSS`, `-JS-TW`, `-TS-CSS`, `-TS-TW`).
 - Category routes: `/text-animations`, `/animations`, `/components`, `/micro`, `/backgrounds`, plus `/<category>/<slug>` detail pages with live stage, controls strip, install command, code tabs, related and prev/next.
 - Local workflow: `npm run dev`, `npm run build`, `npm run check` (catalogue integrity), `npm run sync` (pull registry sources, demo props, import map).
@@ -40,7 +40,7 @@ The page is the component. Every component page mounts the actual registry sourc
 
 ## Brand Commitments
 
-Binding: catalogue, category names, flavour terminology and page structure stay true to reactbits.dev. The name, mark and palette are Pixel Kit's own: lime `#c7f24b` accent on neutral graphite, 2×2 pixel-grid mark.
+Binding: catalogue, category names, flavour terminology and page structure stay true to reactbits.dev. The name, mark and palette are Pixel Kit's own: vermilion `#ff4d1f` accent on ink and bone paper neutrals, 2×2 pixel-grid mark, sharp 3px corners, Archivo display with IBM Plex Mono annotations. The landing reads as a printed specimen book: masthead, one live plate, an index strip, then plates that mount real components.
 
 Inherited and now handled: the "React Bits" name, wordmark and tweets are replaced; the Pro pricing claims ($79/year, $129 lifetime, `pro.reactbits.dev`) are gone, with Pro reframed as upstream. Component source remains MIT React Bits and is credited in the footer and README. Nothing inherited presents itself as this product's own evidence.
 
