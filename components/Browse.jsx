@@ -3,14 +3,8 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import { COMPONENTS, CATEGORIES } from '@/app/lib/catalog';
-
-const ART = {
-  'text-animations': <span className="art-type">Aa</span>,
-  animations: <span className="art-orb"><i /></span>,
-  components: <span className="art-ui"><i /><i /><i /></span>,
-  micro: <span className="art-pill"><i /></span>,
-  backgrounds: <span className="art-wave" />,
-};
+import RbThumb from './RbThumb';
+import ART from './art';
 
 export default function Browse({ initialCategory = 'all' }) {
   const [cat, setCat] = useState(initialCategory);
@@ -79,7 +73,7 @@ export default function Browse({ initialCategory = 'all' }) {
               key={`${c.category}/${c.slug}`}
               style={{ '--h': (i * 37) % 360 }}
             >
-              <span className="c-tile">{ART[c.category]}</span>
+              <RbThumb slug={c.slug} art={ART[c.category]} />
               <span className="c-foot">
                 <b>{c.name}</b>
                 <span className="c-cat">{c.categoryLabel}</span>

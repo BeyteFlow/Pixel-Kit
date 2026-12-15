@@ -33,6 +33,8 @@ const FIX = {
     ),
   },
   'model-viewer': { url: '/assets/3d/sneaker.glb' },
+  // demo logo asset doesn't ship in this repo
+  'staggered-menu': { logoUrl: '/mark.svg' },
 };
 
 class Boundary extends Component {
@@ -88,6 +90,7 @@ export default function RbLive({ slug, fallback = null, bleed = false, bare = fa
     if (!Comp || !wrap.current) return;
     const floor = Math.round(wrap.current.getBoundingClientRect().height);
     const ro = new ResizeObserver(() => {
+      if (!wrap.current) return;
       const need = Math.ceil(wrap.current.scrollHeight);
       if (need > 0) setHeight((h) => Math.max(h, floor, Math.min(need, 1200)));
     });

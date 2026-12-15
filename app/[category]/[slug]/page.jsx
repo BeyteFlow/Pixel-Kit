@@ -2,6 +2,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import RbLive from '@/components/RbLive';
 import DetailCode from '@/components/DetailCode';
+import RbThumb from '@/components/RbThumb';
+import ART from '@/components/art';
 import rbManifest from '@/app/lib/rb-manifest.json';
 import {
   CATEGORIES,
@@ -130,7 +132,7 @@ export default async function ComponentPage({ params }) {
           <div className="rel-grid">
             {related.map((c) => (
               <Link className="c-card" key={c.slug} href={`/${c.category}/${c.slug}`}>
-                <span className="c-tile"><span className="art-type">Aa</span></span>
+                <RbThumb slug={c.slug} art={ART[c.category]} />
                 <span className="c-foot"><b>{c.name}</b><span className="c-cat">{c.categoryLabel}</span></span>
               </Link>
             ))}
