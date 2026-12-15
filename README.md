@@ -23,10 +23,10 @@ npm run check   # catalogue integrity (221 components, slugs, demo mapping)
 
 - Landing page with the real `GradientWaves` shader in the hero, magnitude-faithful preset swaps (the five pills tween the shader and auto-cycle), a self-typing install terminal, hold-to-confirm button, contour/texture canvases, FAQ, theme toggle (persisted), responsive menu. Hero geometry follows the live site; the motion comparison lives in `.reanimate/hero/spec.md`.
 - `/components` — search + five category filters over all 221 components, each card showing the real component (mounted only near the viewport, one shared observer for the grid; offscreen cards use `content-visibility: auto`).
-- Free / Pro / Lifetime tier section: the 221 components are the free MIT set, Pro is the upstream React Bits Pro collection (checkout on reactbits.dev), so nothing here is behind a paywall.
+- One plan, free: all 221 components are the MIT set, priced at nothing, with no account and no paywall anywhere on the site.
 - `/<category>/<slug>` — every component has a page: the real registry component rendered live (fetched from `@react-bits/<Name>-JS-CSS`, same sources `npx shadcn add` installs), a controls strip under the stage (sliders, colour pickers and switches wired to the demo props, with reset), install command, flavour tabs (JS/TS × CSS/Tailwind), facts, related, prev/next. Backgrounds render full-bleed like the live site.
 - Category routes: `/text-animations`, `/animations`, `/components`, `/micro`, `/backgrounds`.
-- Docs, Pro and other links point at the Pixel Kit GitHub repo; the "View original demo" link on each component page points at the upstream reactbits.dev demo.
+- Docs and other links point at the Pixel Kit GitHub repo; the "View original demo" link on each component page points at the upstream reactbits.dev demo.
 
 ## Component sources
 

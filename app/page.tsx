@@ -6,7 +6,6 @@ import RbLive from '@/components/RbLive';
 import { CATEGORIES, TOTAL, getByCategory } from './lib/catalog';
 
 const REPO = 'https://github.com/BeyteFlow/Pixel-Kit';
-const UPSTREAM_PRO = 'https://pro.reactbits.dev/';
 const INSTALL = 'npx shadcn@latest add @react-bits/Aurora-TS-TW';
 
 const Arrow = ({ className = 'arrow' }: { className?: string }) => (
@@ -30,14 +29,6 @@ const SPECIMENS = [
   { slug: 'pulse-heart', name: 'Pulse Heart', cat: 'Micro', href: '/micro/pulse-heart', art: 'React · spring', span: 'w5' },
 ];
 
-const TOOLS = [
-  ['Background Studio', 'Pick an animated background, tune it, export code, a 4K still or a looping video.'],
-  ['Center Stage', 'Turn a screenshot or a recording into a product shot with a floor and a light.'],
-  ['Shape Magic', 'Build a mark from 3D materials, then export SVG, PNG, favicons or React.'],
-  ['Texture Lab', 'Stack effects on a photo or your camera, then export an image, GIF or shareable style.'],
-  ['Sound Lab', 'Tune interface and video sounds, then install one or download WAV, MP3 or OGG.'],
-];
-
 const SUPPORTERS = [
   ['Shadcnblocks', 'Diamond', 'https://shadcnblocks.com/'],
   ['Shadcn UI Kit', 'Silver', 'https://shadcn-ui-kit.com/'],
@@ -45,34 +36,8 @@ const SUPPORTERS = [
   ['Beste', 'Silver', 'https://beste.com/'],
 ];
 
-const PLAN_FREE = [
-  'All 221 components',
-  'Five categories, four flavours',
-  'Live previews and prop controls',
-  'CLI source install',
-  'MIT licence, commercial use',
-];
-
-const PLAN_PRO = [
-  'Everything in Free',
-  '255 more animated components',
-  '400 page sections',
-  '300 app UI blocks',
-  '18 full Next.js templates',
-  '35 agent skills',
-  'New drops for a year',
-];
-
-const PLAN_LIFE = [
-  'Everything in Pro',
-  'One payment, no renewal',
-  'Every future drop included',
-  'Priority help in Discord',
-];
-
 const FAQS = [
-  ['What is included in the free library?', 'All 221 components and backgrounds on this site, across five categories: Text Animations, Animations, Components, Micro and Backgrounds. You can use all of it in personal and commercial projects, and it stays free.'],
-  ['What does Pro add?', 'Pro is the paid collection: 255 more animated components, 400 page sections, 300 app UI blocks, 18 full Next.js templates and 35 agent skills. It is delivered by the upstream React Bits Pro project, so checkout completes there. The 221 components on this site stay free either way.'],
+  ['What is included?', 'All 221 components and backgrounds on this site, across five categories: Text Animations, Animations, Components, Micro and Backgrounds. Everything here is free, in personal and commercial projects alike.'],
   ['What are the four flavours?', 'Every component comes in JavaScript or TypeScript, styled with plain CSS or Tailwind. Pick yours in the Preferences menu in the header and every code tab and install command follows it. With the CLI, the ending of the name picks the flavour: JS-CSS, JS-TW, TS-CSS or TS-TW.'],
   ['Is Pixel Kit only for React?', 'The components on this site are built for React, so they work in Next.js, Vite, Astro or Remix. Working in another framework? There are official ports for Vue, Svelte and Solid: Vue Bits, Svelte Bits and Solid Bits.'],
   ['Can I use Pixel Kit in commercial projects?', 'Yes. The free library is MIT licensed. Copy a component, tune it, ship it in commercial work, and keep the source in your own repo.'],
@@ -213,6 +178,7 @@ export default function Home() {
                 note="The CLI copies the component source into your Next.js, Vite, Astro or Remix project. No wrapper package, no runtime dependency, nothing that can drift out of date."
               />
               <dl className="facts-list">
+                <div><dt>Components</dt><dd>{TOTAL}, all free</dd></div>
                 <div><dt>Flavours</dt><dd>JS · TS · CSS · Tailwind</dd></div>
                 <div><dt>Install</dt><dd>shadcn CLI</dd></div>
                 <div><dt>Runtime deps</dt><dd>none</dd></div>
@@ -239,75 +205,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ============ TIERS ============ */}
-      <section className="section" id="pro">
-        <div className="container">
-          <Head
-            title="Free forever. Pro when you want the rest."
-            note="The 221 components on this site are the free set and stay MIT. Pro is a bigger library sold by the upstream project, so checkout completes there."
-          />
-
-          <div className="tiers">
-            <article className="tier reveal">
-              <div className="tier-head"><span className="tier-name">Free</span><span className="tier-state">Included</span></div>
-              <p className="tier-price">$0<small>forever</small></p>
-              <p className="tier-note">The whole library on this site.</p>
-              <ul>{PLAN_FREE.map((item) => <li key={item}>{item}</li>)}</ul>
-              <Link className="btn tier-btn" href="/components">Browse components <Arrow /></Link>
-            </article>
-
-            <article className="tier tier-pro reveal">
-              <div className="tier-head"><span className="tier-name">Pro</span><span className="tier-state">Most chosen</span></div>
-              <p className="tier-price">$79<small>/ year</small></p>
-              <p className="tier-note">Or $129 once. Cancel any time.</p>
-              <ul>{PLAN_PRO.map((item) => <li key={item}>{item}</li>)}</ul>
-              <a className="btn tier-btn" href={UPSTREAM_PRO}>Go Pro <Arrow /></a>
-            </article>
-
-            <article className="tier reveal">
-              <div className="tier-head"><span className="tier-name">Lifetime</span><span className="tier-state">One payment</span></div>
-              <p className="tier-price">$129<small>once</small></p>
-              <p className="tier-note">Pay once, keep every future drop.</p>
-              <ul>{PLAN_LIFE.map((item) => <li key={item}>{item}</li>)}</ul>
-              <a className="btn tier-btn" href={UPSTREAM_PRO}>Buy lifetime <Arrow /></a>
-            </article>
-          </div>
-
-          <p className="tier-fine reveal">
-            Pro is delivered by the upstream React Bits Pro project. Nothing on this page is behind a paywall.
-          </p>
-        </div>
-      </section>
-
-      {/* ============ TOOLS ============ */}
-      <section className="section">
-        <div className="container">
-          <Head
-            title="Five free tools, running in your browser."
-            note="Make the asset before you write the code. Each one exports something you can ship."
-          />
-
-          <ul className="ledger">
-            {TOOLS.map(([name, note]) => (
-              <li className="reveal" key={name}>
-                <a href={UPSTREAM_PRO}>
-                  <span className="ledger-name">{name}</span>
-                  <span className="ledger-note">{note}</span>
-                  <span className="ledger-tag">Free</span>
-                  <CornerArrow />
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       {/* ============ SUPPORTERS ============ */}
       <section className="section">
         <div className="container">
           <Head
-            title="Kept free by these teams."
-            action={<a className="link-u" href={REPO}>Contribute on GitHub <span aria-hidden="true">↗</span></a>}
+            title="The upstream project's supporters."
+            note="Sponsors of React Bits, whose MIT components this library ships."
           />
 
           <ul className="supporters reveal">
@@ -327,22 +230,16 @@ export default function Home() {
       <section className="section">
         <div className="container">
           <Head
-            title="Loved by developers."
-            note="Quotes from the upstream project's timeline."
+            title="Said about the upstream library."
+            note="Public posts about React Bits, whose MIT source this library ships."
           />
 
           <div className="voices">
-            {[VOICES.slice(0, 3), VOICES.slice(3, 6), VOICES.slice(6, 9)].map((column, i) => (
-              <div className="voice-col" key={i}>
-                <div className={`voice-track${i === 1 ? ' slow' : ''}`}>
-                  {[...column, ...column].map(([text, handle], j) => (
-                    <blockquote className="voice" key={`${handle}-${j}`}>
-                      <p>{text}</p>
-                      <cite><span className="voice-mark">{handle.slice(1, 2)}</span>{handle}</cite>
-                    </blockquote>
-                  ))}
-                </div>
-              </div>
+            {VOICES.map(([text, handle]) => (
+              <blockquote className="voice reveal" key={handle}>
+                <p>{text}</p>
+                <cite><span className="voice-mark">{handle.slice(1, 2)}</span>{handle}</cite>
+              </blockquote>
             ))}
           </div>
         </div>
@@ -354,7 +251,7 @@ export default function Home() {
           <div className="faq-split">
             <Head
               title="Questions, answered."
-              note="What is included, how it installs and what costs money. Still stuck? Open an issue on GitHub."
+              note="What is included, how it installs and how you can use it. Still stuck? Open an issue on GitHub."
             />
             <div className="faq reveal">
               {FAQS.map(([q, a]) => (
