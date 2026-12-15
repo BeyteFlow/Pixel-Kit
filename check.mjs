@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { COMPONENTS, CATEGORIES, getComponent } from './app/lib/catalog.js';
+import { COMPONENTS, CATEGORIES, getComponent } from './app/lib/catalog.ts';
 
 assert.equal(CATEGORIES.length, 5, 'five categories');
 assert.equal(COMPONENTS.length, 221, '221 components');

@@ -1,4 +1,21 @@
-export const CATEGORIES = [
+export type CategorySlug = 'text-animations' | 'animations' | 'components' | 'micro' | 'backgrounds';
+
+export interface Category {
+  slug: CategorySlug;
+  label: string;
+  blurb: string;
+}
+
+export interface Component {
+  name: string;
+  slug: string;
+  category: CategorySlug;
+  categoryLabel: string;
+  description: string;
+  install: string;
+}
+
+export const CATEGORIES: Category[] = [
   {
     slug: 'text-animations',
     label: 'Text Animations',
@@ -26,7 +43,7 @@ export const CATEGORIES = [
   },
 ];
 
-const NAMES = {
+const NAMES: Record<CategorySlug, string[]> = {
   'text-animations': [
     'Tech Text', 'Text Loop', 'Masked Heading', 'Particle Text', 'Split Flap Text', 'Warp Text',
     'Stroke Text', 'Depth Text', 'Fold Text', 'Echo Text', 'Split Text', 'Blur Text',
@@ -78,12 +95,12 @@ const NAMES = {
   ],
 };
 
-export const slugify = (name) =>
+export const slugify = (name: string) =>
   name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-export const pascal = (name) => name.replace(/[^a-zA-Z0-9]+/g, '');
+export const pascal = (name: string) => name.replace(/[^a-zA-Z0-9]+/g, '');
 
-const CATEGORY_BLURB = {
+const CATEGORY_BLURB: Record<CategorySlug, string> = {
   'text-animations': 'A text animation for headlines that should not sit still.',
   animations: 'An animation component for movement with intent.',
   components: 'A UI component you would otherwise build from scratch.',
@@ -91,7 +108,7 @@ const CATEGORY_BLURB = {
   backgrounds: 'An animated background you can drop behind any section.',
 };
 
-export const COMPONENTS = CATEGORIES.flatMap(({ slug, label }) =>
+export const COMPONENTS: Component[] = CATEGORIES.flatMap(({ slug, label }) =>
   NAMES[slug].map((name) => {
     const componentSlug = slugify(name);
     return {
@@ -107,13 +124,15 @@ export const COMPONENTS = CATEGORIES.flatMap(({ slug, label }) =>
 
 export const TOTAL = COMPONENTS.length;
 
-export const getComponent = (category, slug) =>
-  COMPONENTS.find((c) => c.category === category && c.slug === slug);
+// Lookups are built once; pages call them on every render.
+const BY_KEY = new Map(COMPONENTS.map((c) => [`${c.category}/${c.slug}`, c]));
+const BY_CATEGORY = new Map(CATEGORIES.map((c) => [c.slug, COMPONENTS.filter((x) => x.category === c.slug)]));
 
-export const getByCategory = (category) =>
-  COMPONENTS.filter((c) => c.category === category);
+export const getComponent = (category: string, slug: string) => BY_KEY.get(`${category}/${slug}`);
 
-export const neighbours = (component) => {
+export const getByCategory = (category: string): Component[] => BY_CATEGORY.get(category as CategorySlug) ?? [];
+
+export const neighbours = (component: Component) => {
   const list = getByCategory(component.category);
   const i = list.findIndex((c) => c.slug === component.slug);
   return {
@@ -122,7 +141,7 @@ export const neighbours = (component) => {
   };
 };
 
-export const DEMO_COPY = {
+export const DEMO_COPY: Record<string, string> = {
   aurora: 'A silky gradient flow, tuned with amplitude, blend and speed.',
   'micro-slats': 'Rows of slats sliding on a loop, fading out at the edges.',
   'electric-logo': 'A neon outline that buzzes like a sign that just came on.',

@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import { Archivo, IBM_Plex_Mono } from 'next/font/google';
 import Script from 'next/script';
 import Nav from '@/components/Nav';
@@ -6,7 +8,7 @@ import './globals.css';
 const archivo = Archivo({ subsets: ['latin'], variable: '--font-archivo', display: 'swap' });
 const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-plex-mono', display: 'swap' });
 
-export const metadata = {
+export const metadata: Metadata = {
   metadataBase: new URL('https://github.com/BeyteFlow/Pixel-Kit'),
   title: {
     default: 'Pixel Kit: Animated React Components',
@@ -23,7 +25,7 @@ export const metadata = {
   icons: { icon: '/mark.svg' },
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning className={`${archivo.variable} ${plexMono.variable}`}>
       <body>

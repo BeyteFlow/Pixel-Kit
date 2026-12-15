@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 
-const LINKS = [
+const LINKS: { href: string; label: string; tag?: string }[] = [
   { href: '/components', label: 'Components' },
   { href: 'https://github.com/BeyteFlow/Pixel-Kit#readme', label: 'Docs' },
   { href: '/#pro', label: 'Pro' },
@@ -34,8 +34,8 @@ export default function Nav() {
 
   useEffect(() => {
     if (!menuOpen) return;
-    const onKey = (e) => { if (e.key === 'Escape') setMenuOpen(false); };
-    const onClick = (e) => { if (!e.target.closest('#nav-menu, #menu-toggle')) setMenuOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setMenuOpen(false); };
+    const onClick = (e: MouseEvent) => { if (!(e.target as Element).closest('#nav-menu, #menu-toggle')) setMenuOpen(false); };
     window.addEventListener('keydown', onKey);
     document.addEventListener('click', onClick);
     return () => {
@@ -51,7 +51,7 @@ export default function Nav() {
     setLight(!light);
   };
 
-  const isInternal = (href) => href.startsWith('/');
+  const isInternal = (href: string) => href.startsWith('/');
 
   return (
     <header className="nav-wrap">

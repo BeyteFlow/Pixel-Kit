@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "check": "node check.mjs",
+    "typecheck": "tsc --noEmit",
     "sync": "node scripts/sync-components.mjs && node scripts/sync-props.mjs && node scripts/make-rb-map.mjs"
   },
   "dependencies": {
@@ -26,5 +27,11 @@
     "react-dom": "^19.3.1",
     "three": "^0.180.0",
     "vgpu": "^0.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
   }
 }

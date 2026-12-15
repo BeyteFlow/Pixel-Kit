@@ -1170,6 +1170,9 @@ h1 {
   display: block; border-radius: 16px; overflow: hidden;
   background: var(--panel); border: 1px solid var(--line);
   transition: transform .22s ease, border-color .22s ease;
+  /* offscreen cards skip layout and paint; the remembered size avoids scroll jump */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 240px;
 }
 .c-card:hover { transform: translateY(-3px); border-color: var(--line-2); }
 .c-card:focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; }

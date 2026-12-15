@@ -11,7 +11,7 @@ const FLAVORS = [
   { id: 'JS-CSS', label: 'JS + CSS', ext: 'jsx', ts: false },
 ];
 
-export default function DetailCode({ name, slug, category }) {
+export default function DetailCode({ name, slug, category }: { name: string; slug: string; category: string }) {
   const [flavor, setFlavor] = useState(FLAVORS[0]);
   const [copied, setCopied] = useState('');
   const comp = pascal(name);
@@ -27,7 +27,7 @@ export default function Page() {
   );
 }`;
 
-  const copy = async (text, key) => {
+  const copy = async (text: string, key: string) => {
     try {
       await navigator.clipboard.writeText(text);
       setCopied(key);

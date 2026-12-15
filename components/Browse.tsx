@@ -1,17 +1,19 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
-import { COMPONENTS, CATEGORIES } from '@/app/lib/catalog';
+import { useDeferredValue, useMemo, useState, type CSSProperties } from 'react';
+import { COMPONENTS, CATEGORIES, type CategorySlug } from '@/app/lib/catalog';
 import RbThumb from './RbThumb';
 import ART from './art';
 
-export default function Browse({ initialCategory = 'all' }) {
+export default function Browse({ initialCategory = 'all' }: { initialCategory?: string }) {
   const [cat, setCat] = useState(initialCategory);
   const [query, setQuery] = useState('');
+  // the grid re-renders 221 cards; keep the input itself responsive while it does
+  const deferred = useDeferredValue(query);
 
-  const counts = useMemo(() => {
-    const out = { all: COMPONENTS.length };
+  const counts = useMemo<Record<string, number>>(() => {
+    const out: Record<string, number> = { all: COMPONENTS.length };
     CATEGORIES.forEach(({ slug }) => {
       out[slug] = COMPONENTS.filter((c) => c.category === slug).length;
     });
@@ -19,11 +21,11 @@ export default function Browse({ initialCategory = 'all' }) {
   }, []);
 
   const visible = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = deferred.trim().toLowerCase();
     return COMPONENTS.filter(
       (c) => (cat === 'all' || c.category === cat) && (!q || c.name.toLowerCase().includes(q)),
     );
-  }, [cat, query]);
+  }, [cat, deferred]);
 
   return (
     <main className="browse">
@@ -71,9 +73,9 @@ export default function Browse({ initialCategory = 'all' }) {
               className="c-card"
               href={`/${c.category}/${c.slug}`}
               key={`${c.category}/${c.slug}`}
-              style={{ '--h': (i * 37) % 360 }}
+              style={{ '--h': (i * 37) % 360 } as CSSProperties}
             >
-              <RbThumb slug={c.slug} art={ART[c.category]} />
+              <RbThumb slug={c.slug} art={ART[c.category as CategorySlug]} />
               <span className="c-foot">
                 <b>{c.name}</b>
                 <span className="c-cat">{c.categoryLabel}</span>

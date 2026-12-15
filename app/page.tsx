@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import HeroWaves from '@/components/HeroWaves';
 import LandingFx from '@/components/LandingFx';
 import RbLive from '@/components/RbLive';
@@ -8,7 +9,7 @@ const REPO = 'https://github.com/BeyteFlow/Pixel-Kit';
 const UPSTREAM_PRO = 'https://pro.reactbits.dev/';
 const INSTALL = 'npx shadcn@latest add @react-bits/Aurora-TS-TW';
 
-const Arrow = ({ className = 'arrow' }) => (
+const Arrow = ({ className = 'arrow' }: { className?: string }) => (
   <svg className={className} viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" /></svg>
 );
 
@@ -90,7 +91,13 @@ const VOICES = [
   ['Really impressed. Check it out. The Splash Cursor effect is amazing.', '@makwanadeepam'],
 ];
 
-const Head = ({ title, note, action }) => (
+interface HeadProps {
+  title: ReactNode;
+  note?: ReactNode;
+  action?: ReactNode;
+}
+
+const Head = ({ title, note, action }: HeadProps) => (
   <div className="head reveal">
     <div className="head-row">
       <h2>{title}</h2>

@@ -8,7 +8,7 @@ const OUT = path.resolve('components/rb');
 const MANIFEST = path.resolve('app/lib/rb-manifest.json');
 
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-const catalog = await import('../app/lib/catalog.js');
+const catalog = await import('../app/lib/catalog.ts');
 const byNorm = new Map();
 for (const c of catalog.COMPONENTS) {
   byNorm.set(norm(c.name), c);

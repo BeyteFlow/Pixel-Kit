@@ -1,8 +1,13 @@
 'use client';
 
 import { Component, useEffect, useMemo, useRef, useState } from 'react';
+import type { ComponentType, ReactNode } from 'react';
 import { RB, RB_GPU } from './rb-map';
-import PROPS from './rb-props.json';
+import PROPS_JSON from './rb-props.json';
+
+type Props = Record<string, unknown>;
+
+const PROPS = PROPS_JSON as Record<string, Props>;
 
 // demo-only keys from the live site's control panel, not component props
 const DROP = new Set(['preset', 'showCallback']);
@@ -10,7 +15,7 @@ const DROP = new Set(['preset', 'showCallback']);
 // The live demo resolves its own control state into props (a "formats" preset id
 // becomes an options array). Copy the resolved values here instead of passing
 // the control values straight through.
-const FIX = {
+const FIX: Record<string, Props> = {
   'rotating-text': { texts: ['Pixel Kit', 'Animate anything', 'Copy one file'] },
   'logo-loop': { logos: ['React', 'Next', 'Motion', 'GSAP'].map((t) => ({ node: t })) },
   'prompt-bar': { models: undefined, efforts: undefined, dictation: undefined },
@@ -37,8 +42,8 @@ const FIX = {
   'staggered-menu': { logoUrl: '/mark.svg' },
 };
 
-class Boundary extends Component {
-  constructor(props) {
+class Boundary extends Component<{ fallback: ReactNode; children?: ReactNode }, { dead: boolean }> {
+  constructor(props: { fallback: ReactNode; children?: ReactNode }) {
     super(props);
     this.state = { dead: false };
   }
@@ -52,16 +57,23 @@ class Boundary extends Component {
   }
 }
 
+interface RbLiveProps {
+  slug: string;
+  fallback?: ReactNode;
+  bleed?: boolean;
+  bare?: boolean;
+}
+
 /** Renders the real registry component for a slug, client-only, with the preview as fallback. */
-export default function RbLive({ slug, fallback = null, bleed = false, bare = false }) {
-  const [Comp, setComp] = useState(null);
+export default function RbLive({ slug, fallback = null, bleed = false, bare = false }: RbLiveProps) {
+  const [Comp, setComp] = useState<ComponentType<Props> | null>(null);
   const [failed, setFailed] = useState(false);
   const [height, setHeight] = useState(0);
   const [gpu, setGpu] = useState(false);
-  const wrap = useRef(null);
+  const wrap = useRef<HTMLDivElement | null>(null);
 
   // demo defaults, minus keys that only made sense on the live site's own page
-  const base = useMemo(
+  const base = useMemo<Props>(
     () => ({
       ...Object.fromEntries(
         Object.entries(PROPS[slug] || {}).filter(
@@ -80,7 +92,7 @@ export default function RbLive({ slug, fallback = null, bleed = false, bare = fa
   useEffect(() => setProps(base), [base]);
 
   useEffect(() => {
-    setGpu(!!navigator.gpu);
+    setGpu(!!(navigator as Navigator & { gpu?: unknown }).gpu);
   }, []);
 
   // Some stacks draw past their own box (cards fan out); grow the stage to fit
@@ -108,7 +120,9 @@ export default function RbLive({ slug, fallback = null, bleed = false, bare = fa
     load()
       .then((mod) => {
         if (!alive) return;
-        const found = mod.default || Object.values(mod).find((v) => typeof v === 'function');
+        const found = (mod.default || Object.values(mod).find((v) => typeof v === 'function')) as
+          | ComponentType<Props>
+          | undefined;
         if (found) setComp(() => found);
         else setFailed(true);
       })
@@ -122,18 +136,18 @@ export default function RbLive({ slug, fallback = null, bleed = false, bare = fa
   if (!Comp) return fallback;
   if (RB_GPU.has(slug) && !gpu) return fallback;
 
-  const children = props.children ?? (props.text === undefined ? 'Pixel Kit' : undefined);
+  const children = (props.children as ReactNode) ?? (props.text === undefined ? 'Pixel Kit' : undefined);
 
   // Only primitive demo props (and hex colour lists) are editable; objects need real controls.
-  const isHexList = (v) =>
+  const isHexList = (v: unknown): v is string[] =>
     Array.isArray(v) && v.length > 0 && v.every((c) => typeof c === 'string' && /^#[0-9a-f]{3,8}$/i.test(c));
   const controls = Object.entries(props).filter(
     ([k, v]) =>
       k !== 'children' &&
       !(FIX[slug] && k in FIX[slug]) &&
       (typeof v === 'string' || typeof v === 'number' || typeof v === 'boolean' || isHexList(v))
-  );
-  const label = (k) => k.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
+  ) as [string, string | number | boolean | string[]][];
+  const label = (k: string) => k.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
 
   return (
     <div className="rb-host">
@@ -163,7 +177,7 @@ export default function RbLive({ slug, fallback = null, bleed = false, bare = fa
                         onChange={(e) =>
                           setProps((p) => ({
                             ...p,
-                            [key]: p[key].map((x, j) => (j === i ? e.target.value : x)),
+                            [key]: (p[key] as string[]).map((x, j) => (j === i ? e.target.value : x)),
                           }))
                         }
                       />

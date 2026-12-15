@@ -15,11 +15,13 @@ import {
 
 export const dynamicParams = false;
 
+type PageProps = { params: Promise<{ category: string; slug: string }> };
+
 export function generateStaticParams() {
   return COMPONENTS.map((c) => ({ category: c.category, slug: c.slug }));
 }
 
-export async function generateMetadata({ params }) {
+export async function generateMetadata({ params }: PageProps) {
   const { category, slug } = await params;
   const component = getComponent(category, slug);
   if (!component) return {};
@@ -34,7 +36,7 @@ const DocsArrow = () => (
   <svg className="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" /></svg>
 );
 
-function Preview({ name, category }) {
+function Preview({ name, category }: { name: string; category: string }) {
   const cat = CATEGORIES.find((c) => c.slug === category);
   return (
     <div className="preview-live" aria-hidden="true">
@@ -46,7 +48,7 @@ function Preview({ name, category }) {
   );
 }
 
-export default async function ComponentPage({ params }) {
+export default async function ComponentPage({ params }: PageProps) {
   const { category, slug } = await params;
   const component = getComponent(category, slug);
   if (!component) notFound();

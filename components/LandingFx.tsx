@@ -5,22 +5,23 @@ import { useEffect } from 'react';
 export default function LandingFx() {
   useEffect(() => {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const cleanups = [];
-    const on = (target, event, fn, opts) => {
+    const cleanups: (() => void)[] = [];
+    const on = (target: EventTarget, event: string, fn: EventListener, opts?: AddEventListenerOptions) => {
       target.addEventListener(event, fn, opts);
       cleanups.push(() => target.removeEventListener(event, fn, opts));
     };
 
     /* ---------- reveal on scroll ---------- */
-    const reveal = Array.from(document.querySelectorAll('.reveal'));
+    const reveal = Array.from(document.querySelectorAll<HTMLElement>('.reveal'));
     if ('IntersectionObserver' in window && !reduced) {
       const io = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
           if (!e.isIntersecting) return;
-          const siblings = Array.from(e.target.parentElement.children);
-          e.target.style.transitionDelay = `${(siblings.indexOf(e.target) % 3) * 70}ms`;
-          e.target.classList.add('in');
-          io.unobserve(e.target);
+          const target = e.target as HTMLElement;
+          const siblings = Array.from(target.parentElement!.children);
+          target.style.transitionDelay = `${(siblings.indexOf(target) % 3) * 70}ms`;
+          target.classList.add('in');
+          io.unobserve(target);
         });
       }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
       reveal.forEach((el) => io.observe(el));
@@ -30,9 +31,9 @@ export default function LandingFx() {
     }
 
     /* ---------- topo contours ---------- */
-    const contourCanvas = document.getElementById('contours');
+    const contourCanvas = document.getElementById('contours') as HTMLCanvasElement | null;
     if (contourCanvas) {
-      const ctx = contourCanvas.getContext('2d');
+      const ctx = contourCanvas.getContext('2d')!;
       let w = 0, h = 0, dpr = 1, raf = 0, t0 = 0;
       const clusters = [
         { x: .18, y: .62, s: 1.15, rot: .2, p: 0 },
@@ -48,7 +49,7 @@ export default function LandingFx() {
         contourCanvas.height = Math.round(h * dpr);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       };
-      const ring = (cx, cy, base, phase, alpha) => {
+      const ring = (cx: number, cy: number, base: number, phase: number, alpha: number) => {
         ctx.beginPath();
         const steps = 120;
         for (let i = 0; i <= steps; i++) {
@@ -63,7 +64,7 @@ export default function LandingFx() {
         ctx.strokeStyle = `rgba(255,255,255,${alpha})`;
         ctx.stroke();
       };
-      const paint = (t) => {
+      const paint = (t: number) => {
         ctx.fillStyle = '#0b090f';
         ctx.fillRect(0, 0, w, h);
         ctx.lineWidth = 1;
@@ -79,7 +80,7 @@ export default function LandingFx() {
           ctx.restore();
         }
       };
-      const loop = (ms) => {
+      const loop = (ms: number) => {
         if (!t0) t0 = ms;
         paint((ms - t0) / 1000);
         raf = requestAnimationFrame(loop);
@@ -99,9 +100,9 @@ export default function LandingFx() {
     }
 
     /* ---------- letter burst ---------- */
-    const letterCanvas = document.getElementById('letters');
+    const letterCanvas = document.getElementById('letters') as HTMLCanvasElement | null;
     if (letterCanvas) {
-      const ctx = letterCanvas.getContext('2d');
+      const ctx = letterCanvas.getContext('2d')!;
       const glyphs = 'XS8O0BXW';
       const draw = () => {
         const dpr = Math.min(devicePixelRatio || 1, 2);
@@ -139,37 +140,37 @@ export default function LandingFx() {
     }
 
     /* ---------- hold to confirm ---------- */
-    const holdBtn = document.getElementById('hold-btn');
+    const holdBtn = document.getElementById('hold-btn') as HTMLElement | null;
     if (holdBtn) {
-      const label = holdBtn.querySelector('span');
+      const label = holdBtn.querySelector('span')!;
       const HOLD = 900;
       let raf = 0, start = 0, done = false;
       const reset = () => {
         cancelAnimationFrame(raf);
         raf = 0;
         if (done) return;
-        holdBtn.style.setProperty('--p', 0);
+        holdBtn.style.setProperty('--p', '0');
         label.textContent = 'Hold to confirm';
       };
       const finish = () => {
         done = true;
         holdBtn.classList.add('done');
-        holdBtn.style.setProperty('--p', 1);
+        holdBtn.style.setProperty('--p', '1');
         label.textContent = 'Confirmed ✓';
         setTimeout(() => {
           done = false;
           holdBtn.classList.remove('done');
-          holdBtn.style.setProperty('--p', 0);
+          holdBtn.style.setProperty('--p', '0');
           label.textContent = 'Hold to confirm';
         }, 1600);
       };
-      const tick = (ms) => {
+      const tick = (ms: number) => {
         const p = Math.min((ms - start) / HOLD, 1);
         holdBtn.style.setProperty('--p', p.toFixed(3));
         if (p >= 1) finish();
         else raf = requestAnimationFrame(tick);
       };
-      const begin = (e) => {
+      const begin = (e: Event) => {
         if (done) return;
         e.preventDefault();
         start = performance.now();
@@ -178,7 +179,9 @@ export default function LandingFx() {
       on(holdBtn, 'pointerdown', begin);
       ['pointerup', 'pointerleave', 'pointercancel'].forEach((ev) => on(holdBtn, ev, reset));
       on(holdBtn, 'keydown', (e) => {
-        if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) begin(e);
+        const key = (e as KeyboardEvent).key;
+        const repeat = (e as KeyboardEvent).repeat;
+        if ((key === ' ' || key === 'Enter') && !repeat) begin(e);
       });
       on(holdBtn, 'keyup', reset);
       on(holdBtn, 'blur', reset);
@@ -186,10 +189,10 @@ export default function LandingFx() {
     }
 
     /* ---------- terminal types the command ---------- */
-    const cmdEl = document.querySelector('.term-cmd');
+    const cmdEl = document.querySelector<HTMLElement>('.term-cmd');
     if (cmdEl && !reduced) {
-      const cmd = cmdEl.dataset.cmd;
-      let i = 0, timer = 0;
+      const cmd = cmdEl.dataset.cmd ?? '';
+      let i = 0, timer: ReturnType<typeof setTimeout> | undefined;
       const type = () => {
         cmdEl.textContent = cmd.slice(0, ++i);
         if (i < cmd.length) timer = setTimeout(type, 34);
@@ -197,16 +200,16 @@ export default function LandingFx() {
       timer = setTimeout(type, 700);
       cleanups.push(() => clearTimeout(timer));
     } else if (cmdEl) {
-      cmdEl.textContent = cmdEl.dataset.cmd;
+      cmdEl.textContent = cmdEl.dataset.cmd ?? '';
     }
 
     /* ---------- copy install command ---------- */
-    const copyBtns = document.querySelectorAll('[data-copy]');
+    const copyBtns = document.querySelectorAll<HTMLElement>('[data-copy]');
     copyBtns.forEach((copyBtn) => {
       const icon = copyBtn.innerHTML;
       on(copyBtn, 'click', async () => {
         try {
-          await navigator.clipboard.writeText(copyBtn.dataset.copy);
+          await navigator.clipboard.writeText(copyBtn.dataset.copy ?? '');
           copyBtn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>';
           setTimeout(() => { copyBtn.innerHTML = icon; }, 1400);
         } catch (e) {}
