@@ -27,6 +27,7 @@ The page is the component. Every component page mounts the actual registry sourc
 - Dark theme by default, light theme available and persisted (`localStorage` key `pk-theme`).
 - Four flavours of every component: JavaScript or TypeScript, plain CSS or Tailwind. Names encode it (`<Name>-JS-CSS`, `-JS-TW`, `-TS-CSS`, `-TS-TW`).
 - Category routes: `/text-animations`, `/animations`, `/components`, `/micro`, `/backgrounds`, plus `/<category>/<slug>` detail pages with live stage, controls strip, install command, code tabs, related and prev/next.
+- `/components` is the community-style browser: a sticky search + sort bar, a category rail with counts that becomes wrapping chips under 900px, and a three-across grid of live plates. Search, sort and category are `@ui-sdk/react` primitives (Input with a clear part, SegmentedControl), styled by the app rather than by the library.
 - Local workflow: `npm run dev`, `npm run build`, `npm run check` (catalogue integrity), `npm run sync` (pull registry sources, demo props, import map).
 - Docs and other entries point at the Pixel Kit GitHub repo; each component page links to the upstream reactbits.dev demo.
 - One plan: free. There is no Pro or Lifetime tier, no pricing and no checkout anywhere in the product.

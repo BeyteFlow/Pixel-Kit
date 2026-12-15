@@ -5,7 +5,7 @@ import RbLive from './RbLive';
 
 // Design canvas each thumbnail is laid out on, then scaled down to the tile width
 // (must match .rb-thumb in globals.css).
-const W = 420;
+const W = 560;
 
 /* One observer and one resize listener for the whole grid. Per-card observers
    cost more than the previews they gate once a page holds 200+ cards. */
